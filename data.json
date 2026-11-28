@@ -1,0 +1,1737 @@
+{
+  "checked": "2026-11-28",
+  "scope": "Municipality of Naples with Pietrarsa at Naples–Portici border; dated, current public product/venue catalogues. Product participation distinct from whether a venue opens on a specific date.",
+  "terms_url": "https://new.campaniartecard.it/it/termini-d-uso",
+  "excluded": {
+    "santa-chiara": {
+      "reason": "Official issuer expressly withdrew all Artecard access on 2023-08-01. Some WWW regional discount lists still carry the name.",
+      "url": "https://www.campaniartecard.it/napoli-3-giorni/"
+    }
+  },
+  "passes": {
+    "napoli3": {
+      "name": "Napoli Artecard",
+      "url": "https://new.campaniartecard.it/it/pass/napoli-artecard",
+      "legacy_url": "https://www.campaniartecard.it/napoli-3-giorni/",
+      "digital_price_eur": 27,
+      "rule": "Three eligible included admissions in three calendar days, then reduced admission at subsequent eligible sites (up to 50%). Urban transit included."
+    },
+    "napoli3y": {
+      "name": "Napoli Artecard Giovani UE",
+      "url": "https://new.campaniartecard.it/it/pass/napoli-artecard-giovani",
+      "legacy_url": "https://www.campaniartecard.it/napoli-3-giorni-giovani/",
+      "digital_price_eur": 16,
+      "rule": "Up to ten included admissions at specified sites in three calendar days. Other listed sites allow reduced admission. Urban public transport included. EU citizens aged 18–24 inclusive."
+    },
+    "campania3": {
+      "name": "Campania Artecard 3",
+      "url": "https://new.campaniartecard.it/it/pass/campania-artecard-3",
+      "legacy_url": "https://www.campaniartecard.it/campania-3-giorni/",
+      "digital_price_eur": 41,
+      "rule": "Two eligible included admissions anywhere in the regional pass in three calendar days, then reduced admission at subsequent eligible sites (up to 50%). Regional transit included."
+    },
+    "campania3y": {
+      "name": "Campania Artecard 3 Giovani UE",
+      "url": "https://new.campaniartecard.it/it/pass/campania-artecard-3-giovani",
+      "legacy_url": "https://www.campaniartecard.it/campania-3-giorni-giovani/",
+      "digital_price_eur": 30,
+      "rule": "Up to thirty included admissions at specified regional sites in three calendar days. Other listed sites allow reduced admission. Regional public transport included. EU citizens aged 18–24 inclusive."
+    },
+    "campania7": {
+      "name": "Campania Artecard 7",
+      "url": "https://new.campaniartecard.it/it/pass/campania-artecard-7",
+      "legacy_url": "https://www.campaniartecard.it/campania-7-giorni/",
+      "digital_price_eur": 43,
+      "rule": "Five eligible included admissions anywhere in the regional pass in seven calendar days, then reduced admission at subsequent eligible sites (up to 50%). Transport excluded."
+    },
+    "gold": {
+      "name": "Campania Artecard 365 Gold",
+      "url": "https://new.campaniartecard.it/it/pass/campania-artecard-365-gold",
+      "legacy_url": "https://www.campaniartecard.it/365-abbonamento-gold/",
+      "digital_price_eur": 50,
+      "rule": "Up to two visits per year at each included site. Other listed sites allow reduced admission. Transport excluded."
+    },
+    "goldy": {
+      "name": "Campania Artecard 365 Gold Giovani UE",
+      "url": "https://new.campaniartecard.it/it/pass/campania-artecard-365-gold-giovani",
+      "legacy_url": "https://www.campaniartecard.it/365-abbonamento-gold-giovani/",
+      "digital_price_eur": 36,
+      "rule": "Up to two visits per year at each included site. Other listed sites allow reduced admission. Transport excluded. EU citizens aged 18–24 inclusive."
+    },
+    "lite": {
+      "name": "Campania Artecard 365 Lite",
+      "url": "https://new.campaniartecard.it/it/pass/campania-artecard-365-lite",
+      "legacy_url": "https://www.campaniartecard.it/365-lite/",
+      "digital_price_eur": 26,
+      "rule": "One visit per year at each included site. The product table publishes no discount list. Transport excluded."
+    },
+    "litey": {
+      "name": "Campania Artecard 365 Lite Giovani UE",
+      "url": "https://new.campaniartecard.it/it/pass/campania-artecard-365-lite-giovani",
+      "legacy_url": "https://www.campaniartecard.it/365-lite-giovani/",
+      "digital_price_eur": 16,
+      "rule": "One visit per year at each included site. The product table publishes no discount list. Transport excluded. EU citizens aged 18–24 inclusive."
+    }
+  },
+  "venues": [
+    {
+      "id": "mann-museo-archeologico-nazionale-di-napoli",
+      "name": "MANN - Museo Archeologico Nazionale di Napoli",
+      "shortName": "MANN · Museo Archeologico Nazionale",
+      "description": "Roman sculpture from the Farnese collection and finds from Pompeii and Herculaneum fill the galleries.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8532574,
+          "lon": 14.2506128,
+          "address": "Piazza Museo 18/19",
+          "label": "MANN · Museo Archeologico Nazionale",
+          "source": "https://www.museoarcheologiconapoli.it/dove-siamo/",
+          "coordinateSource": "https://www.openstreetmap.org/node/13194316969"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/mann-museo-archeologico-nazionale-di-napoli",
+      "notes": [],
+      "visitNote": "The mosaics and Secret Cabinet are closed through 15 February 2027. The epigraphy collection is also closed. The museum publishes a day-by-day schedule for the remaining galleries.",
+      "visitSources": [
+        "https://www.museoarcheologiconapoli.it/piano-di-apertura-collezioni/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-e-real-bosco-di-capodimonte",
+      "name": "Museo e Real Bosco di Capodimonte",
+      "shortName": "Museo e Real Bosco di Capodimonte",
+      "description": "A royal palace above Naples houses paintings from the Farnese collection, with woodland paths outside.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8676958,
+          "lon": 14.2505992,
+          "address": "Via Miano 2, Museo di Capodimonte",
+          "label": "Museo e Real Bosco di Capodimonte",
+          "source": "https://new.campaniartecard.it/it/luoghi/museo-e-real-bosco-di-capodimonte",
+          "coordinateSource": "https://www.openstreetmap.org/node/13739806774"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-e-real-bosco-di-capodimonte",
+      "notes": [],
+      "visitNote": "The museum closes on Wednesdays. The Real Bosco grounds open daily on a separate seasonal schedule.",
+      "visitSources": [
+        "https://capodimonte.cultura.gov.it/orari/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "certosa-e-museo-di-san-martino",
+      "name": "Certosa e Museo di San Martino",
+      "shortName": "Certosa e Museo di San Martino",
+      "description": "Walk the former monastery’s marble cloisters and see the elaborate Cuciniello Nativity scene.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8439131,
+          "lon": 14.2406931,
+          "address": "Largo San Martino",
+          "label": "Certosa e Museo di San Martino",
+          "source": "https://new.campaniartecard.it/it/luoghi/certosa-e-museo-di-san-martino",
+          "coordinateSource": "https://www.openstreetmap.org/node/12836603227"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/certosa-e-museo-di-san-martino",
+      "notes": [],
+      "visitNote": "The charterhouse museum normally closes on Wednesdays. The castle next door has its own entrance.",
+      "visitSources": [
+        "https://museicampania.cultura.gov.it/wp-content/uploads/Carta_Servizi_Certosa_SanMartino_NA.pdf",
+        "https://new.campaniartecard.it/it/pass/napoli-artecard"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "castel-sant-elmo",
+      "name": "Castel Sant’Elmo e Museo del Novecento",
+      "shortName": "Castel Sant’Elmo",
+      "description": "The star-shaped fortress overlooks the bay and houses a museum of 20th-century Neapolitan art.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8450037,
+          "lon": 14.2387382,
+          "address": "Via Tito Angelini 22",
+          "label": "Castel Sant’Elmo",
+          "source": "https://museicampania.cultura.gov.it/struttura/sede/",
+          "coordinateSource": "https://www.openstreetmap.org/node/4154364247"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/castel-sant-elmo",
+      "notes": [],
+      "visitNote": "The castle and the Novecento museum have different schedules. The castle normally opens daily and the Novecento museum closes on Tuesdays.",
+      "visitSources": [
+        "https://museicampania.cultura.gov.it/wp-content/uploads/Carta_Servizi_SantElmo_NA.pdf"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "complesso-monumentale-donnaregina-museo-diocesano-di-napoli",
+      "name": "Complesso Monumentale Donnaregina - Museo Diocesano di Napoli",
+      "shortName": "Donnaregina · Museo Diocesano",
+      "description": "The diocesan collection occupies two neighbouring churches, one Gothic and one Baroque.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8537912,
+          "lon": 14.258871,
+          "address": "Largo Donnaregina, Chiesa di Santa Maria Donnaregina Nuova",
+          "label": "Donnaregina · Museo Diocesano",
+          "source": "https://new.campaniartecard.it/it/luoghi/complesso-monumentale-donnaregina-museo-diocesano-di-napoli",
+          "coordinateSource": "https://www.openstreetmap.org/node/10874125119"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/complesso-monumentale-donnaregina-museo-diocesano-di-napoli",
+      "notes": [],
+      "visitNote": "The diocesan museum spans the churches of Donnaregina Vecchia and Donnaregina Nuova. Reserve ahead for a guided tour.",
+      "visitSources": [
+        "https://www.museodiocesanonapoli.com/orari-e-tariffe/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "palazzo-reale-di-napoli",
+      "name": "Palazzo Reale di Napoli",
+      "shortName": "Palazzo Reale",
+      "description": "A monumental staircase leads to the furnished state apartments of Naples’ former rulers.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8363844,
+          "lon": 14.2501293,
+          "address": "Piazza del Plebiscito 1, Cortile d’Onore",
+          "label": "Palazzo Reale",
+          "source": "https://palazzorealedinapoli.org/informazioni-per-la-visita/",
+          "coordinateSource": "https://www.openstreetmap.org/node/13743117431"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/palazzo-reale-di-napoli",
+      "notes": [],
+      "visitNote": "The Hall of Mirrors, Hall of Hercules and part of the Still Life Room are closed during restoration. The other State Apartment rooms remain on the visitor route.",
+      "visitSources": [
+        "https://palazzorealedinapoli.org/inizio-cantiere-di-restauro-del-salone-dercole-e-modifica-del-percorso-di-visita-dellappartamento-di-etichetta-da-giovedi-1ottobre/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-civico-di-castel-nuovo",
+      "name": "Museo Civico di Castel Nuovo",
+      "shortName": "Castel Nuovo · Museo Civico",
+      "description": "The seafront castle, also called Maschio Angioino, has a marble triumphal arch and a civic museum.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8384,
+          "lon": 14.2526,
+          "address": "Via Vittorio Emanuele III, Arco Trionfale",
+          "label": "Castel Nuovo · Museo Civico",
+          "source": "https://tour.napoli.it/it/napoli/cosa-vedere/dettagli/castelnuovo-maschio-angioino",
+          "coordinateSource": "https://it.wikipedia.org/wiki/Arco_trionfale_del_Castel_Nuovo"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-civico-di-castel-nuovo",
+      "notes": [],
+      "visitNote": "The second-floor picture gallery and third-floor 20th-century collection are closed for maintenance. The city ticket office confirms €5 with Artecard after the included visits.",
+      "visitSources": [
+        "https://biglietti.comune.napoli.it/availability"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-della-ceramica-duca-di-martina-in-villa-floridiana",
+      "name": "Museo della Ceramica \"Duca di Martina\" in Villa Floridiana",
+      "shortName": "Museo Duca di Martina",
+      "description": "European porcelain and Asian ceramics are displayed inside Villa Floridiana in Vomero.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8394208,
+          "lon": 14.2301005,
+          "address": "Via Domenico Cimarosa 77, Villa Floridiana",
+          "label": "Museo Duca di Martina",
+          "source": "https://museicampania.cultura.gov.it/villa-floridiana-riaperto-lingresso-di-via-cimarosa/",
+          "coordinateSource": "https://www.openstreetmap.org/node/3733540789"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-della-ceramica-duca-di-martina-in-villa-floridiana",
+      "notes": [],
+      "visitNote": "The ceramics museum normally closes on Tuesdays. The Via Cimarosa park entrance reopened in May 2026.",
+      "visitSources": [
+        "https://museicampania.cultura.gov.it/wp-content/uploads/Carta_Servizi_Duca_Martina_NA.pdf",
+        "https://museicampania.cultura.gov.it/villa-floridiana-riaperto-lingresso-di-via-cimarosa/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-diego-aragona-pignatelli-cortes",
+      "name": "Museo Diego Aragona Pignatelli Cortes",
+      "shortName": "Villa Pignatelli",
+      "description": "This neoclassical house museum preserves the furniture and decorated rooms of a Chiaia villa.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8340002,
+          "lon": 14.2337544,
+          "address": "Riviera di Chiaia 200, Villa Pignatelli",
+          "label": "Villa Pignatelli",
+          "source": "https://cultura.gov.it/index.php/luogo/museo-diego-aragona-pignatelli-cortes",
+          "coordinateSource": "https://www.openstreetmap.org/node/13244567345"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-diego-aragona-pignatelli-cortes",
+      "notes": [],
+      "visitNote": "The villa museum remains open. Its separate Carriage Museum is temporarily closed.",
+      "visitSources": [
+        "https://palazzorealedinapoli.org/informazioni-per-la-visita/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-madre",
+      "name": "Museo Madre",
+      "shortName": "Museo Madre",
+      "description": "Contemporary installations occupy the rooms of Palazzo Donnaregina near the cathedral.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "included",
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8551228,
+          "lon": 14.2585862,
+          "address": "Via Luigi Settembrini 79",
+          "label": "Museo Madre",
+          "source": "https://new.campaniartecard.it/it/luoghi/museo-madre",
+          "coordinateSource": "https://www.openstreetmap.org/node/13789450954"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-madre",
+      "notes": [],
+      "visitNote": "The library and media library are temporarily closed. Renovations affect exhibition areas. The main museum remains open.",
+      "visitSources": [
+        "https://www.madrenapoli.it/visita/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-arca-arte-religiosa-contemporanea",
+      "name": "Museo ARCA - Arte Religiosa Contemporanea nel Complesso Monumentale di Santa Maria la Nova",
+      "shortName": "Santa Maria la Nova · Museo ARCA",
+      "description": "Contemporary religious art fills part of the Santa Maria la Nova monastic complex.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8438724,
+          "lon": 14.2527119,
+          "address": "Piazza Santa Maria la Nova 44",
+          "label": "Santa Maria la Nova · Museo ARCA",
+          "source": "https://cultura.gov.it/luogo/arca-museo-di-arte-religiosa-contemporanea",
+          "coordinateSource": "https://www.openstreetmap.org/node/13291325542"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-arca-arte-religiosa-contemporanea",
+      "notes": [
+        "The modern catalogue combines Santa Maria la Nova and Museo ARCA into one site. The WWW list names them on separate lines."
+      ],
+      "visitNote": "The museum is inside Santa Maria la Nova. Artecard identifies the museum and complex as one entry.",
+      "visitSources": [
+        "https://new.campaniartecard.it/en/pass/napoli-artecard",
+        "https://www.campaniartecard.it/wp-content/uploads/2016/04/interno_brochure_10gennaio2023_ITA.pdf"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-del-corallo-ascione",
+      "name": "Museo del Corallo Ascione",
+      "shortName": "Museo del Corallo Ascione",
+      "description": "Tools, carved cameos and finished jewellery trace the Ascione family’s work in coral.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8381289,
+          "lon": 14.2496526,
+          "address": "Piazzetta Matilde Serao 19, Galleria Umberto I",
+          "label": "Museo del Corallo Ascione",
+          "source": "https://new.campaniartecard.it/it/luoghi/museo-del-corallo-ascione",
+          "coordinateSource": "https://www.openstreetmap.org/node/4258447333"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-del-corallo-ascione",
+      "notes": [],
+      "visitNote": "Guided visits only. Book directly with the museum in advance.",
+      "visitSources": [
+        "https://ascione.it/museo/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "complesso-monumentale-sant-anna-dei-lombardi",
+      "name": "Complesso Monumentale Sant’Anna dei Lombardi",
+      "shortName": "Sant’Anna dei Lombardi",
+      "description": "Renaissance sculpture and Vasari’s frescoed sacristy survive in this former monastery.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.844985,
+          "lon": 14.250555,
+          "address": "Piazza Monteoliveto 4",
+          "label": "Sant’Anna dei Lombardi",
+          "source": "https://santannadeilombardi.okticket.it/it/ticket/home/info",
+          "coordinateSource": "https://www.openstreetmap.org/way/248688357"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/complesso-monumentale-sant-anna-dei-lombardi",
+      "notes": [],
+      "visitNote": "Groups must reserve. The site sells specialist experiences separately from ordinary admission.",
+      "visitSources": [
+        "https://www.santannadeilombardi.com/it/orari-e-tariffe/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "gallerie-d-italia",
+      "name": "Gallerie d’Italia",
+      "shortName": "Gallerie d’Italia · Napoli",
+      "description": "A former bank on Via Toledo houses Caravaggio’s final painting, The Martyrdom of Saint Ursula.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.840558,
+          "lon": 14.2488138,
+          "address": "Via Toledo, 177",
+          "label": "Gallerie d’Italia · Napoli",
+          "source": "https://new.campaniartecard.it/it/luoghi/gallerie-d-italia",
+          "coordinateSource": "https://new.campaniartecard.it/it/luoghi/gallerie-d-italia"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/gallerie-d-italia",
+      "notes": [],
+      "visitNote": "The current Naples museum is at Via Toledo 177. Admission is free for everyone on the first Sunday of each month.",
+      "visitSources": [
+        "https://gallerieditalia.com/it/napoli/pianifica-la-tua-visita/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "tesoro-di-san-gennaro",
+      "name": "Tesoro di San Gennaro",
+      "shortName": "Tesoro di San Gennaro",
+      "description": "The treasury displays the jewels and silverwork offered to Naples’ patron saint.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8522834,
+          "lon": 14.2596841,
+          "address": "Via Duomo 149",
+          "label": "Tesoro di San Gennaro",
+          "source": "https://new.campaniartecard.it/it/luoghi/tesoro-di-san-gennaro",
+          "coordinateSource": "https://www.openstreetmap.org/node/13789450951"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/tesoro-di-san-gennaro",
+      "notes": [],
+      "visitNote": "The adult Napoli 3-day pass explicitly covers one Treasury Museum admission from the three included visits. The youth pass has a reduced rate.",
+      "visitSources": [
+        "https://www.campaniartecard.it/tour-item/tesoro-di-san-gennaro/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-civico-gaetano-filangieri",
+      "name": "Museo Civico Gaetano Filangieri",
+      "shortName": "Museo Civico Gaetano Filangieri",
+      "description": "Palazzo Como houses Prince Filangieri’s collection of paintings, ceramics and arms.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8490134,
+          "lon": 14.2607436,
+          "address": "Via Duomo 288",
+          "label": "Museo Civico Gaetano Filangieri",
+          "source": "https://new.campaniartecard.it/it/luoghi/museo-civico-gaetano-filangieri",
+          "coordinateSource": "https://www.openstreetmap.org/node/3515649877"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-civico-gaetano-filangieri",
+      "notes": [],
+      "visitNote": "Individual reservations are optional at this museum in Palazzo Como, Via Duomo 288.",
+      "visitSources": [
+        "https://cultura.gov.it/luogo/museo-civico-gaetano-filangieri",
+        "https://filangierimuseo.okticket.it/it/ticket/home/info"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-plart",
+      "name": "Museo Plart",
+      "shortName": "Museo Plart",
+      "description": "Design objects and artworks show how artists and manufacturers have used plastics.",
+      "modern": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "included",
+        "napoli3y": "discount",
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.836212,
+          "lon": 14.2323342,
+          "address": "Via Giuseppe Martucci, 48",
+          "label": "Museo Plart",
+          "source": "https://new.campaniartecard.it/it/luoghi/museo-plart",
+          "coordinateSource": "https://new.campaniartecard.it/it/luoghi/museo-plart"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-plart",
+      "notes": [
+        "The operator scans the pass. Its published scan outcomes are included, 50% reduced, or full price, depending on the product. The WWW regional tables explicitly mention Plart in their eligible categories."
+      ],
+      "visitNote": "Present the QR code at the museum. When eligible for the cash-desk reduction the scanner applies 50%. The museum recommends reservations for groups over ten.",
+      "visitSources": [
+        "https://fondazioneplart.it/visita/"
+      ],
+      "operator_sources": [
+        "https://fondazioneplart.it/visita/"
+      ]
+    },
+    {
+      "id": "complesso-monumentale-e-biblioteca-dei-girolamini",
+      "name": "Complesso monumentale e Biblioteca dei Girolamini",
+      "shortName": "Chiesa e Museo dei Girolamini",
+      "description": "Visit the Oratorians’ richly decorated church off Via dei Tribunali.",
+      "modern": {
+        "napoli3": "included",
+        "campania3": "included",
+        "campania7": "included",
+        "gold": "included",
+        "lite": "included"
+      },
+      "legacy": {
+        "gold": "included"
+      },
+      "points": [
+        {
+          "lat": 40.851715,
+          "lon": 14.25855,
+          "address": "Piazza dei Girolamini, Via dei Tribunali",
+          "label": "Chiesa-museo",
+          "source": "https://girolamini.cultura.gov.it/apertura-e-orari-dei-servizi/",
+          "coordinateSource": "https://www.openstreetmap.org/way/1235224050"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/complesso-monumentale-e-biblioteca-dei-girolamini",
+      "notes": [],
+      "visitNote": "Artecard confirms entry to the church-museum off Via dei Tribunali. The library has a separate entrance and visiting schedule. Check its arrangements separately.",
+      "visitSources": [
+        "https://girolamini.cultura.gov.it/apertura-e-orari-dei-servizi/",
+        "https://www.campaniartecard.it/tour-item/complesso-monumentale-e-biblioteca-dei-girolamini/",
+        "https://girolamini.cultura.gov.it/eventi-e-news/domenicalmuseo-1-novembre-2026/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "area-marina-protetta-parco-sommerso-di-gaiola",
+      "name": "Area Marina Protetta Parco Sommerso di Gaiola",
+      "shortName": "Parco Sommerso di Gaiola",
+      "description": "Submerged Roman remains and marine habitats lie off the rocky Posillipo coast.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.7923874,
+          "lon": 14.1876222,
+          "address": "Discesa Gaiola, Scogliera Cala San Basilio",
+          "label": "Parco Sommerso di Gaiola",
+          "source": "https://www.areamarinaprotettagaiola.it/centro-visite",
+          "coordinateSource": "https://www.openstreetmap.org/node/12803872237"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/area-marina-protetta-parco-sommerso-di-gaiola",
+      "notes": [],
+      "visitNote": "Shore entry is free. Book online from May to September. From October to April you can also register at the entrance while space remains. Artecard discounts apply to listed water activities. The park closes during weather alerts.",
+      "visitSources": [
+        "https://www.areamarinaprotettagaiola.it/accesso",
+        "https://www.campaniartecard.it/tour-item/area-marina-protetta-parco-sommerso-gaiola/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "catacombe-di-napoli",
+      "name": "Catacombe di Napoli",
+      "shortName": "Catacombe di Napoli",
+      "description": "Guides lead visitors through the underground burial galleries of San Gennaro and San Gaudioso.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8650574,
+          "lon": 14.2473645,
+          "address": "Via Capodimonte 13, beside Basilica del Buon Consiglio",
+          "label": "San Gennaro",
+          "source": "https://catacombedinapoli.it/it/pianifica-visita-guidata-napoli/",
+          "coordinateSource": "https://www.openstreetmap.org/node/6022470990"
+        },
+        {
+          "lat": 40.859515,
+          "lon": 14.249127,
+          "address": "Via Sanità 123, Basilica di Santa Maria della Sanità",
+          "label": "San Gaudioso",
+          "source": "https://catacombedinapoli.it/it/pianifica-visita-guidata-napoli/",
+          "coordinateSource": "https://www.openstreetmap.org/way/29509497"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/catacombe-di-napoli",
+      "notes": [
+        "One Artecard partner with two visit locations, San Gennaro and San Gaudioso. Both are identified as discount-only by the issuer."
+      ],
+      "visitNote": "Advance booking is required for the guided visit. The operator lists €9 with Artecard. San Gennaro starts at Via Capodimonte 13 and San Gaudioso at Via Sanità 123. Access for visitors with reduced mobility at San Gennaro is temporarily suspended.",
+      "visitSources": [
+        "https://catacombedinapoli.it/it/pianifica-visita-guidata-napoli/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "centro-museale-delle-scienze-naturali-e-fisiche",
+      "name": "Centro Museale delle Scienze Naturali e Fisiche",
+      "shortName": "Musei delle Scienze Naturali e Fisiche",
+      "description": "Five university collections cover fossils, minerals, animals, anthropology and historical physics instruments.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8462489,
+          "lon": 14.2564001,
+          "address": "Via Mezzocannone 8",
+          "label": "Mineralogy, Zoology, Anthropology and Physics",
+          "source": "https://www.museiscienzenaturaliefisiche.it/it/chi-siamo/sedi.html",
+          "coordinateSource": "https://www.openstreetmap.org/node/13287788573"
+        },
+        {
+          "lat": 40.8473891,
+          "lon": 14.2582307,
+          "address": "Largo San Marcellino 10",
+          "label": "Palaeontology",
+          "source": "https://www.museiscienzenaturaliefisiche.it/it/chi-siamo/sedi.html",
+          "coordinateSource": "https://www.openstreetmap.org/node/13287788578"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/centro-museale-delle-scienze-naturali-e-fisiche",
+      "notes": [],
+      "visitNote": "The five university museums span two locations. Mineralogy, Zoology, Anthropology and Physics are at Via Mezzocannone 8. Palaeontology is at San Marcellino e Festo.",
+      "visitSources": [
+        "https://new.campaniartecard.it/en/luoghi/centro-museale-delle-scienze-naturali-e-fisiche"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "chiesa-di-santa-luciella-ai-librai",
+      "name": "Chiesa di Santa Luciella ai Librai",
+      "shortName": "Santa Luciella ai Librai",
+      "description": "A small church near the bookbinders’ quarter opens onto an underground burial chamber.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8493023,
+          "lon": 14.2571058,
+          "address": "Vico Santa Luciella 5/6",
+          "label": "Santa Luciella ai Librai",
+          "source": "https://new.campaniartecard.it/it/luoghi/chiesa-di-santa-luciella-ai-librai",
+          "coordinateSource": "https://www.openstreetmap.org/way/270701756"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/chiesa-di-santa-luciella-ai-librai",
+      "notes": [],
+      "visitNote": "Respiriamo Arte runs guided visits to the church and its underground burial space. The entrance is Vico Santa Luciella 5/6.",
+      "visitSources": [
+        "https://new.campaniartecard.it/en/luoghi/chiesa-di-santa-luciella-ai-librai",
+        "https://www.museoarcheologiconapoli.it/acqua-storia-comune-neapolis/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "chiesa-dei-ss-filippo-e-giacomo",
+      "name": "Chiesa dei SS. Filippo e Giacomo",
+      "shortName": "Santi Filippo e Giacomo",
+      "description": "This was the church of Naples’ silk guild, which shaped the neighbourhood’s craft and trade.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8489525,
+          "lon": 14.2571222,
+          "address": "Via San Biagio dei Librai 118",
+          "label": "Santi Filippo e Giacomo",
+          "source": "https://new.campaniartecard.it/it/luoghi/chiesa-dei-ss-filippo-e-giacomo",
+          "coordinateSource": "https://www.openstreetmap.org/node/14250081408"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/chiesa-dei-ss-filippo-e-giacomo",
+      "notes": [],
+      "visitNote": "The silk guild church is visited on a guided route. Artecard lists Friday, Saturday and Sunday at Via San Biagio dei Librai 118.",
+      "visitSources": [
+        "https://new.campaniartecard.it/en/luoghi/chiesa-dei-ss-filippo-e-giacomo"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "complesso-monumentale-di-san-lorenzo-maggiore-la-neapolis-sotterrata",
+      "name": "Complesso Monumentale di San Lorenzo Maggiore - La Neapolis Sotterrata",
+      "shortName": "San Lorenzo Maggiore · Neapolis Sotterrata",
+      "description": "Beneath San Lorenzo Maggiore, an excavated Roman street runs past the remains of shops.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.85092585,
+          "lon": 14.257435617373,
+          "address": "Piazza San Gaetano, 316 - Napoli",
+          "label": "San Lorenzo Maggiore · Neapolis Sotterrata",
+          "source": "https://new.campaniartecard.it/it/luoghi/complesso-monumentale-di-san-lorenzo-maggiore-la-neapolis-sotterrata",
+          "coordinateSource": "https://new.campaniartecard.it/it/luoghi/complesso-monumentale-di-san-lorenzo-maggiore-la-neapolis-sotterrata"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/complesso-monumentale-di-san-lorenzo-maggiore-la-neapolis-sotterrata",
+      "notes": [],
+      "visitNote": "Artecard costs €7, normally €9. The optional guided tour is €2 extra per adult. The entrance for La Neapolis Sotterrata is Piazza San Gaetano 316.",
+      "visitSources": [
+        "https://laneapolissotterrata.it/Home/InfoVisite"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "complesso-museale-santa-maria-delle-anime-del-purgatorio-ad-arco",
+      "name": "Complesso Museale Santa Maria delle Anime del Purgatorio ad Arco",
+      "shortName": "Purgatorio ad Arco",
+      "description": "An upper church and an underground chapel tell the story of Naples’ devotion to souls in purgatory.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.850518,
+          "lon": 14.255672,
+          "address": "Via dei Tribunali 39",
+          "label": "Purgatorio ad Arco",
+          "source": "https://new.campaniartecard.it/it/luoghi/complesso-museale-santa-maria-delle-anime-del-purgatorio-ad-arco",
+          "coordinateSource": "https://www.openstreetmap.org/way/270097736"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/complesso-museale-santa-maria-delle-anime-del-purgatorio-ad-arco",
+      "notes": [],
+      "visitNote": "The upper church and underground church form one visitor route. Reserve the included Italian guided visit by email.",
+      "visitSources": [
+        "https://www.purgatorioadarco.it/info-contatti/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "doma-complesso-monumentale-di-san-domenico-maggiore",
+      "name": "DOMA - Complesso Monumentale di San Domenico Maggiore",
+      "shortName": "San Domenico Maggiore · DOMA",
+      "description": "The guided visit enters the Dominican church’s sacristy and treasury.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.84855,
+          "lon": 14.25448,
+          "address": "Piazza San Domenico Maggiore 8A",
+          "label": "San Domenico Maggiore · DOMA",
+          "source": "https://domasandomenicomaggiore.okticket.it/it/ticket/home/info",
+          "coordinateSource": "https://www.openstreetmap.org/way/151347628"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/doma-complesso-monumentale-di-san-domenico-maggiore",
+      "notes": [],
+      "visitNote": "The standard guided route covers the sacristy and treasury. Its official ticket vendor lists Artecard for the €6 reduced ticket.",
+      "visitSources": [
+        "https://www.okticket.it/it/ticket/home/index/13/standard"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "galleria-borbonica",
+      "name": "Galleria Borbonica",
+      "shortName": "Galleria Borbonica",
+      "description": "Explore the Bourbon tunnel below Pizzofalcone, where wartime shelters and vintage vehicles survive.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "campania3": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8328909,
+          "lon": 14.2434358,
+          "address": "Via Domenico Morelli 61, Parcheggio Morelli",
+          "label": "Via Morelli",
+          "source": "https://www.galleriaborbonica.com/it/percorsi/standard",
+          "coordinateSource": "https://www.openstreetmap.org/node/8913565234"
+        },
+        {
+          "lat": 40.8354768,
+          "lon": 14.246277,
+          "address": "Vico del Grottone 4",
+          "label": "Vico del Grottone",
+          "source": "https://www.galleriaborbonica.com/it/percorsi/standard",
+          "coordinateSource": "https://www.openstreetmap.org/node/4194078289"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/galleria-borbonica",
+      "notes": [],
+      "visitNote": "Show the card at the ticket office for 20% off the Standard guided route. Book ahead and check the entrance on the reservation.",
+      "visitSources": [
+        "https://www.galleriaborbonica.com/it/info",
+        "https://galleriaborbonica.com/it/percorsi/standard"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "musa-museo-degli-strumenti-astronomici",
+      "name": "MuSa - Museo degli Strumenti Astronomici",
+      "shortName": "MuSA · Museo degli Strumenti Astronomici",
+      "description": "Historic telescopes and instruments preserve the work of the Capodimonte Observatory.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8635663,
+          "lon": 14.255511724619,
+          "address": "Salita Moiariello 16, Napoli",
+          "label": "MuSA · Museo degli Strumenti Astronomici",
+          "source": "https://new.campaniartecard.it/it/luoghi/musa-museo-degli-strumenti-astronomici",
+          "coordinateSource": "https://new.campaniartecard.it/it/luoghi/musa-museo-degli-strumenti-astronomici"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/musa-museo-degli-strumenti-astronomici",
+      "notes": [],
+      "visitNote": "The observatory requests advance booking for groups, schools and workshops.",
+      "visitSources": [
+        "https://www.beniculturali.inaf.it/archivi/INAF/files/carta%20dei%20servizi%20MuSA.pdf"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "musap-museo-artistico-politecnico",
+      "name": "MUSAP - Museo Artistico Politecnico",
+      "shortName": "MUSAP · Museo Artistico Politecnico",
+      "description": "Palazzo Zapata houses paintings and sculpture collected by Naples’ artists’ circle.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8371511,
+          "lon": 14.2483463,
+          "address": "Piazza Trieste E Trento, 48",
+          "label": "MUSAP · Museo Artistico Politecnico",
+          "source": "https://new.campaniartecard.it/it/luoghi/musap-museo-artistico-politecnico",
+          "coordinateSource": "https://new.campaniartecard.it/it/luoghi/musap-museo-artistico-politecnico"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/musap-museo-artistico-politecnico",
+      "notes": [],
+      "visitNote": "The museum is on the second floor of Palazzo Zapata at Piazza Trieste e Trento. Its posted schedule runs Tuesday to Saturday.",
+      "visitSources": [
+        "https://musapnapoli.it/contatti/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-hermann-nitsch",
+      "name": "Museo Hermann Nitsch",
+      "shortName": "Museo Hermann Nitsch",
+      "description": "Installations and archives document the Austrian artist’s experimental performance work.",
+      "modern": {
+        "napoli3": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8502685,
+          "lon": 14.248118,
+          "address": "Vico Lungo Pontecorvo, 29/d, Napoli",
+          "label": "Museo Hermann Nitsch",
+          "source": "https://new.campaniartecard.it/it/luoghi/museo-hermann-nitsch",
+          "coordinateSource": "https://new.campaniartecard.it/it/luoghi/museo-hermann-nitsch"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-hermann-nitsch",
+      "notes": [],
+      "visitNote": "The museum confirms a 25% Artecard reduction.",
+      "visitSources": [
+        "https://www.museonitsch.org/en/visit/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-della-moda-fondazione-mondragone",
+      "name": "Museo della Moda - Fondazione Mondragone",
+      "shortName": "Museo della Moda · Mondragone",
+      "description": "Textiles and historic garments trace the craft of dressmaking in Naples.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.83784105,
+          "lon": 14.2424111,
+          "address": "Piazzetta Mondragone, 18 Napoli",
+          "label": "Museo della Moda · Mondragone",
+          "source": "https://new.campaniartecard.it/it/luoghi/museo-della-moda-fondazione-mondragone",
+          "coordinateSource": "https://new.campaniartecard.it/it/luoghi/museo-della-moda-fondazione-mondragone"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-della-moda-fondazione-mondragone",
+      "notes": [],
+      "visitNote": "Weekend visits require advance booking.",
+      "visitSources": [
+        "https://museodellamodanapoli.com/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "parco-archeologico-ambientale-del-pausilypon",
+      "name": "Parco Archeologico - Ambientale del Pausilypon",
+      "shortName": "Parco Archeologico del Pausilypon",
+      "description": "The Grotta di Seiano leads to a Roman seaside villa and its ancient theatres.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.7998561,
+          "lon": 14.1763484,
+          "address": "Discesa Coroglio 36, Grotta di Seiano",
+          "label": "Parco Archeologico del Pausilypon",
+          "source": "https://www.gaiola.org/pausilypon",
+          "coordinateSource": "https://www.openstreetmap.org/way/124086243"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-ambientale-del-pausilypon",
+      "notes": [],
+      "visitNote": "Closed from 1 October 2026 for restoration and safety work. Access normally starts at Grotta di Seiano, Discesa Coroglio 36.",
+      "visitSources": [
+        "https://www.gaiola.org/pausilypon"
+      ],
+      "operator_sources": [],
+      "closed": true
+    },
+    {
+      "id": "centro-di-musica-antica-pieta-dei-turchini",
+      "name": "Centro di Musica Antica Pietà dei Turchini",
+      "shortName": "Pietà de’ Turchini",
+      "description": "An early-music foundation stages concerts in two Neapolitan churches.",
+      "modern": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8391494,
+          "lon": 14.2427882,
+          "address": "Via Santa Caterina da Siena 38",
+          "label": "Santa Caterina da Siena",
+          "source": "https://www.turchini.it/sede/",
+          "coordinateSource": "https://www.openstreetmap.org/way/113735503"
+        },
+        {
+          "lat": 40.8335325,
+          "lon": 14.2364574,
+          "address": "Riviera di Chiaia 254",
+          "label": "San Rocco a Chiaia",
+          "source": "https://www.turchini.it/sede/",
+          "coordinateSource": "https://maps.app.goo.gl/rP1Fs9XCdHpaRLXr9"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/centro-di-musica-antica-pieta-dei-turchini",
+      "notes": [
+        "Music and concert venue; this is a cultural partner rather than a museum collection."
+      ],
+      "visitNote": "A concert benefit with two listed venues. Check the programme for either Santa Caterina da Siena, Via Santa Caterina da Siena 38, or San Rocco, Riviera di Chiaia 254. Artecard lists €7 against €10.",
+      "visitSources": [
+        "https://www.campaniartecard.it/tour-item/centro-di-musica-antica-pieta-de-turchini/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "pio-monte-della-misericordia",
+      "name": "Pio Monte della Misericordia",
+      "shortName": "Pio Monte della Misericordia",
+      "description": "Caravaggio’s Seven Works of Mercy hangs above the altar, with a picture gallery upstairs.",
+      "modern": {
+        "napoli3": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "campania7": "included",
+        "goldy": "included"
+      },
+      "operator_override": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount",
+        "lite": "discount",
+        "litey": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8519307,
+          "lon": 14.2602763,
+          "address": "Via dei Tribunali 253",
+          "label": "Pio Monte della Misericordia",
+          "source": "https://piomontedellamisericordia.it/contatti/",
+          "coordinateSource": "https://www.openstreetmap.org/node/5381366301"
+        }
+      ],
+      "url": "https://piomontedellamisericordia.it/contatti/",
+      "notes": [
+        "The museum explicitly offers Artecard holders reduced admission only at €8, including where the pass issuer lists an annual visit as included."
+      ],
+      "visitNote": "The venue confirms €8 with Artecard. Admission covers the church with Caravaggio’s Seven Works of Mercy and the upstairs picture gallery.",
+      "visitSources": [
+        "https://piomontedellamisericordia.it/",
+        "https://piomontedellamisericordia.it/info-e-orari/"
+      ],
+      "operator_sources": [
+        "https://piomontedellamisericordia.it/info-e-orari/"
+      ]
+    },
+    {
+      "id": "citta-della-scienza",
+      "name": "Città della Scienza",
+      "shortName": "Città della Scienza",
+      "description": "Hands-on science exhibits and a planetarium occupy a former industrial site in Bagnoli.",
+      "modern": {
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.80472,
+          "lon": 14.174506,
+          "address": "Via Coroglio 57/104",
+          "label": "Città della Scienza",
+          "source": "https://cultura.gov.it/luogo/science-centre-di-citta-della-scienza",
+          "coordinateSource": "https://www.openstreetmap.org/way/1495677472"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/citta-della-scienza",
+      "notes": [],
+      "visitNote": "The regional pass pages list a reduced ticket. The science centre and planetarium sell separate tickets and offer a combined option.",
+      "visitSources": [
+        "https://www.campaniartecard.it/tour-item/citta-della-scienza/",
+        "https://cultura.gov.it/luogo/science-centre-di-citta-della-scienza"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "museo-nazionale-ferroviario-di-pietrarsa",
+      "name": "Museo Nazionale Ferroviario di Pietrarsa",
+      "shortName": "Museo Ferroviario di Pietrarsa",
+      "description": "Steam locomotives and historic carriages fill the former railway workshops on the bay.",
+      "modern": {
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania3y": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "operator_override": {
+        "napoli3": "discount",
+        "campania3": "discount",
+        "campania7": "discount",
+        "gold": "discount",
+        "lite": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8217616,
+          "lon": 14.321324,
+          "address": "Via Pietrarsa 15A",
+          "label": "Museo Ferroviario di Pietrarsa",
+          "source": "https://www.fondazionefs.it/it/esplora-il-museo/come-arrivare.html",
+          "coordinateSource": "https://www.openstreetmap.org/node/9453425235"
+        }
+      ],
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-nazionale-ferroviario-di-pietrarsa",
+      "notes": [
+        "The museum explicitly confirms €6 for Napoli 3, Campania 3, Campania 7, 365 and 365 Lite. The site spans the Naples–Portici area and the entrance is at Traversa Pietrarsa, Naples."
+      ],
+      "visitNote": "The railway museum explicitly accepts the Napoli 3-day pass. Independent admission costs €6 with the card, normally €9. Buy at the museum ticket office.",
+      "visitSources": [
+        "https://www.fondazionefs.it/it/esplora-il-museo/tariffe-abbonamenti.html"
+      ],
+      "operator_sources": [
+        "https://www.fondazionefs.it/it/esplora-il-museo/tariffe-abbonamenti.html",
+        "https://www.fondazionefs.it/it/esplora-il-museo/news-eventi/2026/5/13/prosegue-la-collaborazione-tra-la-fondazione-fs-italiane-e-scabe.html"
+      ]
+    },
+    {
+      "id": "ospedale-delle-bambole",
+      "name": "Ospedale delle Bambole",
+      "shortName": "Ospedale delle Bambole",
+      "description": "Historic dolls and the tools of their repair are displayed in a family-run doll hospital.",
+      "modern": {},
+      "legacy": {
+        "napoli3": "discount",
+        "napoli3y": "discount",
+        "campania3": "discount",
+        "campania7": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8497403,
+          "lon": 14.2586845,
+          "address": "Via San Biagio dei Librai 39, Palazzo Marigliano",
+          "label": "Ospedale delle Bambole",
+          "source": "https://www.ospedaledellebambole.com/contact-us/",
+          "coordinateSource": "https://www.openstreetmap.org/node/4394926693"
+        }
+      ],
+      "url": "https://www.ospedaledellebambole.com/museo/",
+      "notes": [
+        "Discount-only on the older official product pages where indicated. Absent from all nine modern pass tables."
+      ],
+      "visitNote": "The older Napoli 3-day catalogue lists a discount. The museum sells timed tickets and does not publish an Artecard price. Confirm the concession with the museum before booking.",
+      "visitSources": [
+        "https://www.campaniartecard.it/napoli-3-giorni/",
+        "https://www.ospedaledellebambole.com/",
+        "https://www.azzurroservice.net/biglietti/ospedale-delle-bambole/"
+      ],
+      "operator_sources": []
+    },
+    {
+      "id": "ilcartastorie",
+      "name": "ilCartastorie – Museo dell’Archivio Storico del Banco di Napoli",
+      "shortName": "ilCartastorie",
+      "description": "Multimedia exhibits use historic bank records to reconstruct the lives of people in Naples.",
+      "modern": {},
+      "legacy": {
+        "campania3y": "discount",
+        "campania7": "included"
+      },
+      "points": [
+        {
+          "lat": 40.8527655,
+          "lon": 14.263013,
+          "address": "Via dei Tribunali 214",
+          "label": "ilCartastorie",
+          "source": "https://www.ilcartastorie.it/contatti/",
+          "coordinateSource": "https://www.openstreetmap.org/node/13823591981"
+        }
+      ],
+      "url": "https://www.ilcartastorie.it/",
+      "notes": [
+        "Older official Campania 7 list includes this venue among first five choices and later reduced entries. Older official Campania 3 Giovani list offers discount. Absent from all nine modern pass tables."
+      ],
+      "visitNote": "",
+      "visitSources": [],
+      "operator_sources": []
+    },
+    {
+      "id": "napoli-sotterranea",
+      "name": "Napoli Sotterranea",
+      "shortName": "Napoli Sotterranea",
+      "description": "A guided descent from Piazza San Gaetano explores ancient tunnels and underground cisterns.",
+      "modern": {},
+      "legacy": {
+        "goldy": "discount"
+      },
+      "points": [
+        {
+          "lat": 40.8510787,
+          "lon": 14.256847,
+          "address": "Piazza San Gaetano 68",
+          "label": "Napoli Sotterranea",
+          "source": "https://www.napolisotterranea.org/faq/",
+          "coordinateSource": "https://www.openstreetmap.org/node/5126351599"
+        }
+      ],
+      "url": "https://www.napolisotterranea.org/",
+      "notes": [
+        "Appears as a discount-only partner on the older official Gold Giovani product table. Separate underground attraction from La Neapolis Sotterrata."
+      ],
+      "visitNote": "",
+      "visitSources": [],
+      "operator_sources": []
+    }
+  ]
+}

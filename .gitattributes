@@ -1,0 +1,3 @@
+*.pbf binary
+*.ttf binary
+vendor/** -diff
