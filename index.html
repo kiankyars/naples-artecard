@@ -1,26 +1,27 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f9f7ef"><meta name="description" content="Find Naples museums and cultural sites on your Artecard. Compare admissions, check entrances and get walking directions.">
-<title>Napoli Artecard · Visitor map</title><link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f9f7ef"><meta name="description" content="Explore Pompeii, Herculaneum, Naples and the rest of Campania with the 365 Lite Artecard. Find included sites, visitor entrances and directions.">
+<title>Campania Artecard · 365 Lite map</title><link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css"><link rel="stylesheet" href="style.css">
 </head><body>
 <header class="mast">
-  <div class="brand"><img src="icon.svg" alt="" width="46" height="46"><h1>Napoli <em>Artecard</em></h1></div>
-  <div class="pass-tools"><label for="pass">Your pass</label><select id="pass" aria-label="Choose your Artecard"><option>Napoli · 3 days</option></select><button class="guide-button" id="guide-open">Pass guide</button></div>
+  <div class="brand"><img src="icon.svg" alt="" width="46" height="46"><h1>Campania <em>Artecard</em></h1></div>
+  <div class="pass-tools"><label for="pass">Your pass</label><select id="pass" aria-label="Choose your Artecard"><option>365 Lite</option></select><button class="guide-button" id="guide-open">Pass guide</button></div>
 </header>
 <main class="atlas">
   <aside class="directory" aria-label="Places directory">
     <div class="directory-head">
       <div class="section-title"><h2>Places to visit</h2><button id="saved-filter" class="saved-filter" aria-pressed="false" title="Show saved places"><svg class="icon"><use href="#bookmark"></use></svg> Saved</button></div>
-      <label class="searchbox"><svg class="icon"><use href="#search-glyph"></use></svg><input type="search" id="search" placeholder="Search places or addresses" aria-label="Search places or addresses"></label>
+      <label class="searchbox"><svg class="icon"><use href="#search-glyph"></use></svg><input type="search" id="search" placeholder="Search places, towns or addresses" aria-label="Search places, towns or addresses"></label>
       <div class="filters" role="group" aria-label="Admission filter"><button data-filter="all" aria-pressed="true">All</button><button data-filter="included" aria-pressed="false"><i class="dot included"></i>Included</button><button data-filter="discount" aria-pressed="false"><i class="dot discount"></i>Discount</button></div>
+      <label id="area-control" class="area-control" hidden>Area <select id="area"><option value="">All Campania</option></select></label>
       <p id="rule" class="rule"></p>
     </div>
     <div class="result-head"><span id="count" role="status">Loading places…</span><button id="reset" hidden>Clear filters</button></div>
     <div id="list" class="list"></div>
   </aside>
-  <section class="map-section" aria-label="Map of Naples">
+  <section class="map-section" aria-label="Map of Artecard destinations">
     <div id="map"></div><div id="pins" aria-label="Venue markers"></div>
     <div class="map-controls">
       <button id="fit" title="Fit all matching places" aria-label="Fit all matching places"><svg class="icon"><use href="#expand"></use></svg></button>
@@ -28,7 +29,7 @@
       <div class="zoom"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button></div>
     </div>
     <div id="notice" class="notice" role="status" hidden></div>
-    <button id="centre" class="city-label" title="Zoom to the historic centre"><svg class="icon"><use href="#pin"></use></svg>Centro storico</button>
+    <button id="centre" class="city-label" title="Show Pompeii Archaeological Park"><svg class="icon"><use href="#pin"></use></svg><span id="shortcut-name">Pompeii</span></button>
     <div class="legend"><span><i class="dot included"></i>Included visit</span><span><i class="dot discount"></i>Reduced ticket</span><span><i class="cluster-key">3</i>Nearby pins</span></div>
     <div class="attribution"><a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a></div>
     <section class="detail" id="detail" aria-label="Place details" hidden></section>

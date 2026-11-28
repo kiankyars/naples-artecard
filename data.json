@@ -1,6 +1,6 @@
 {
   "checked": "2026-11-28",
-  "scope": "Municipality of Naples with Pietrarsa at Naples–Portici border; dated, current public product/venue catalogues. Product participation distinct from whether a venue opens on a specific date.",
+  "scope": "All Campania destinations for 365 Lite and 365 Lite Giovani. The other seven pass views cover Naples and Pietrarsa on the Naples–Portici border.",
   "terms_url": "https://new.campaniartecard.it/it/termini-d-uso",
   "excluded": {
     "santa-chiara": {
@@ -63,14 +63,16 @@
       "url": "https://new.campaniartecard.it/it/pass/campania-artecard-365-lite",
       "legacy_url": "https://www.campaniartecard.it/365-lite/",
       "digital_price_eur": 26,
-      "rule": "One visit per year at each included site. The product table publishes no discount list. Transport excluded."
+      "rule": "One visit per year at each included site across Campania, starting with your first use. Public transport is extra.",
+      "listNote": "Artecard advertises 34 sites and names 39 places in its current included list. The map shows every named place. Some share a ticket or circuit. The earlier guide also names the Mithraeum at Santa Maria Capua Vetere. Artecard access to the Vesuvius crater is suspended."
     },
     "litey": {
       "name": "Campania Artecard 365 Lite Giovani UE",
       "url": "https://new.campaniartecard.it/it/pass/campania-artecard-365-lite-giovani",
       "legacy_url": "https://www.campaniartecard.it/365-lite-giovani/",
       "digital_price_eur": 16,
-      "rule": "One visit per year at each included site. The product table publishes no discount list. Transport excluded. EU citizens aged 18–24 inclusive."
+      "rule": "One visit per year at each included site across Campania. The youth pass is for ages 18–24. See the issuer’s citizenship and reciprocity rules. Public transport is extra.",
+      "listNote": "Artecard advertises 34 sites and names 38 places in its current included list. The map shows every named place. Some share a ticket or circuit. The earlier guide also names the Mithraeum at Santa Maria Capua Vetere. Artecard access to the Vesuvius crater is suspended."
     }
   },
   "venues": [
@@ -1732,6 +1734,1365 @@
       "visitNote": "",
       "visitSources": [],
       "operator_sources": []
+    },
+    {
+      "id": "parco-archeologico-delle-terme-di-baia",
+      "name": "Parco Archeologico delle Terme di Baia",
+      "shortName": "Terme di Baia",
+      "description": "Terraces of Roman baths climb the volcanic hillside above the harbour at Baia.",
+      "regionOnly": true,
+      "area": "Campi Flegrei",
+      "locality": "Bacoli",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-delle-terme-di-baia",
+      "points": [
+        {
+          "lat": 40.8183731,
+          "lon": 14.0692413,
+          "label": "Terme di Baia",
+          "address": "Via Sella di Baia 22, Bacoli",
+          "source": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-delle-terme-di-baia",
+          "coordinateSource": "https://www.openstreetmap.org/node/7833067508"
+        }
+      ],
+      "visitNote": "Reserve a free Artecard ticket in the Musei Italiani app for the visit. The issuer applies this rule to all four Campi Flegrei sites.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/pass/campania-artecard-365-lite",
+        "https://pafleg.cultura.gov.it/it/7/info",
+        "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-cuma"
+      ],
+      "circuit": "Campi Flegrei"
+    },
+    {
+      "id": "anfiteatro-flavio-di-pozzuoli",
+      "name": "Anfiteatro Flavio di Pozzuoli",
+      "shortName": "Anfiteatro Flavio",
+      "description": "The arena and its underground passages illustrate how spectacles were staged in Roman Puteoli.",
+      "regionOnly": true,
+      "area": "Campi Flegrei",
+      "locality": "Pozzuoli",
+      "aliases": [
+        "Flavian Amphitheatre"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/anfiteatro-flavio-di-pozzuoli",
+      "points": [
+        {
+          "lat": 40.8265484,
+          "lon": 14.1241777,
+          "label": "Anfiteatro Flavio",
+          "address": "Corso Nicola Terracciano 75, Pozzuoli",
+          "source": "https://new.campaniartecard.it/it/luoghi/anfiteatro-flavio-di-pozzuoli",
+          "coordinateSource": "https://www.openstreetmap.org/node/5047937634"
+        }
+      ],
+      "visitNote": "Reserve a free Artecard ticket in the Musei Italiani app for the visit. The issuer applies this rule to all four Campi Flegrei sites.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/pass/campania-artecard-365-lite",
+        "https://pafleg.cultura.gov.it/it/7/info",
+        "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-cuma"
+      ],
+      "circuit": "Campi Flegrei"
+    },
+    {
+      "id": "parco-archeologico-di-cuma",
+      "name": "Parco Archeologico di Cuma",
+      "shortName": "Parco Archeologico di Cuma",
+      "description": "Paths through the ancient Greek colony lead to the acropolis and the passage known as the Cave of the Sibyl.",
+      "regionOnly": true,
+      "area": "Campi Flegrei",
+      "locality": "Pozzuoli",
+      "aliases": [
+        "Cumae"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-cuma",
+      "points": [
+        {
+          "lat": 40.847839,
+          "lon": 14.055934,
+          "label": "Parco Archeologico di Cuma",
+          "address": "Via Monte di Cuma 1, Pozzuoli",
+          "source": "https://pafleg.cultura.gov.it/it/4388/localita/57/parco-archeologico-di-cuma",
+          "coordinateSource": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD15721598"
+        }
+      ],
+      "visitNote": "Reserve a free Artecard ticket in the Musei Italiani app for the visit. The issuer applies this rule to all four Campi Flegrei sites.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/pass/campania-artecard-365-lite",
+        "https://pafleg.cultura.gov.it/it/7/info",
+        "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-cuma"
+      ],
+      "circuit": "Campi Flegrei"
+    },
+    {
+      "id": "museo-archeologico-dei-campi-flegrei-nel-castello-di-baia",
+      "name": "Museo Archeologico dei Campi Flegrei nel Castello di Baia",
+      "shortName": "Castello di Baia · Museo dei Campi Flegrei",
+      "description": "The fortress displays archaeological finds from the ancient settlements of the Phlegraean Fields.",
+      "regionOnly": true,
+      "area": "Campi Flegrei",
+      "locality": "Bacoli",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-archeologico-dei-campi-flegrei-nel-castello-di-baia",
+      "points": [
+        {
+          "lat": 40.8113434,
+          "lon": 14.0802108,
+          "label": "Castello di Baia · Museo dei Campi Flegrei",
+          "address": "Via Castello 39, Bacoli",
+          "source": "https://comune.bacoli.na.it/vivere-il-comune/luoghi/il-castello-aragonese-di-baia/",
+          "coordinateSource": "https://www.openstreetmap.org/node/677550796"
+        }
+      ],
+      "visitNote": "Reserve a free Artecard ticket in the Musei Italiani app for the visit. The issuer applies this rule to all four Campi Flegrei sites.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/pass/campania-artecard-365-lite",
+        "https://pafleg.cultura.gov.it/it/7/info",
+        "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-cuma"
+      ],
+      "circuit": "Campi Flegrei"
+    },
+    {
+      "id": "reggia-di-caserta",
+      "name": "Reggia di Caserta",
+      "shortName": "Reggia di Caserta",
+      "description": "Vanvitelli’s Bourbon palace opens onto formal gardens, fountains and a long waterway.",
+      "regionOnly": true,
+      "area": "Caserta & ancient Capua",
+      "locality": "Caserta",
+      "aliases": [
+        "Royal Palace of Caserta"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/reggia-di-caserta",
+      "points": [
+        {
+          "lat": 41.0726619,
+          "lon": 14.3271576,
+          "label": "Piazza Carlo di Borbone · Artecard entrance",
+          "address": "Piazza Carlo di Borbone, Caserta",
+          "source": "https://reggiadicaserta.cultura.gov.it/come-raggiungerci/",
+          "coordinateSource": "https://www.openstreetmap.org/node/10971253115"
+        }
+      ],
+      "visitNote": "Collect your Artecard ticket at the info point inside the central entrance on Piazza Carlo di Borbone.",
+      "visitSources": [
+        "https://reggiadicaserta.cultura.gov.it/faq/"
+      ],
+      "circuit": "Caserta and Antica Capua"
+    },
+    {
+      "id": "real-sito-di-carditello",
+      "name": "Real Sito di Carditello",
+      "shortName": "Real Sito di Carditello",
+      "description": "The palace and stables belonged to a Bourbon estate used for horse breeding and farming.",
+      "regionOnly": true,
+      "area": "Caserta & ancient Capua",
+      "locality": "San Tammaro",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/real-sito-di-carditello",
+      "points": [
+        {
+          "lat": 41.0609502,
+          "lon": 14.1921388,
+          "label": "Real Sito di Carditello",
+          "address": "Via Carditello, San Tammaro",
+          "source": "https://www.fondazionecarditello.org/new/contatti/",
+          "coordinateSource": "https://www.openstreetmap.org/node/6055431327"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "anfiteatro-campano",
+      "name": "Anfiteatro Campano",
+      "shortName": "Anfiteatro Campano",
+      "description": "Ancient Capua’s amphitheatre preserves the remains of its arena and the underground spaces used for the games.",
+      "regionOnly": true,
+      "area": "Caserta & ancient Capua",
+      "locality": "Santa Maria Capua Vetere",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/anfiteatro-campano",
+      "points": [
+        {
+          "lat": 41.0835838,
+          "lon": 14.2505882,
+          "label": "Amphitheatre · site entrance",
+          "address": "Piazza I Ottobre 1860, Piazza Adriano, Santa Maria Capua Vetere",
+          "source": "https://cultura.gov.it/luogo/anfiteatro-campano",
+          "coordinateSource": "https://www.openstreetmap.org/node/11771959455"
+        },
+        {
+          "lat": 41.0851645,
+          "lon": 14.2509056,
+          "label": "Museo dei Gladiatori",
+          "address": "Inside the archaeological site, enter via Piazza I Ottobre 1860, Santa Maria Capua Vetere",
+          "source": "https://cultura.gov.it/luogo/anfiteatro-campano",
+          "coordinateSource": "https://www.openstreetmap.org/way/610606038"
+        }
+      ],
+      "visitNote": "The Gladiator Museum adjoins the amphitheatre. Confirm museum access when collecting your circuit ticket.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/luoghi/reggia-di-caserta"
+      ],
+      "circuit": "Caserta and Antica Capua"
+    },
+    {
+      "id": "museo-archeologico-dell-antica-capua",
+      "name": "Museo Archeologico dell’Antica Capua",
+      "shortName": "Museo Archeologico dell’Antica Capua",
+      "description": "Objects from the Bronze Age to the Roman period trace the development of ancient Capua.",
+      "regionOnly": true,
+      "area": "Caserta & ancient Capua",
+      "locality": "Santa Maria Capua Vetere",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-archeologico-dell-antica-capua",
+      "points": [
+        {
+          "lat": 41.080589,
+          "lon": 14.25337,
+          "label": "Museo Archeologico dell’Antica Capua",
+          "address": "Via Roberto d’Angiò 44, Santa Maria Capua Vetere",
+          "source": "https://cultura.gov.it/luogo/museo-archeologico-nazionale-dellantica-capua",
+          "coordinateSource": "https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_dell%27antica_Capua"
+        }
+      ],
+      "visitNote": "Temporarily closed from 2 February 2026 for building works. The Ministry’s current listing gives no reopening date; the Antica Capua circuit continues to offer the amphitheatre and Mithraeum.",
+      "visitSources": [
+        "https://cultura.gov.it/luogo/museo-archeologico-nazionale-dellantica-capua",
+        "https://cultura.gov.it/luogo/anfiteatro-campano",
+        "https://new.campaniartecard.it/it/luoghi/reggia-di-caserta"
+      ],
+      "circuit": "Caserta and Antica Capua",
+      "closed": true
+    },
+    {
+      "id": "mitreo-di-santa-maria-capua-vetere",
+      "name": "Mitreo di Santa Maria Capua Vetere",
+      "shortName": "Mitreo di Santa Maria Capua Vetere",
+      "description": "A fresco of Mithras slaying the bull survives in an underground sanctuary.",
+      "regionOnly": true,
+      "area": "Caserta & ancient Capua",
+      "locality": "Santa Maria Capua Vetere",
+      "aliases": [
+        "Mithraeum",
+        "Mithras"
+      ],
+      "modern": {},
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://cultura.gov.it/luogo/mitreo-di-santa-maria-capua-vetere",
+      "points": [
+        {
+          "lat": 41.0802139,
+          "lon": 14.2520432,
+          "label": "Mitreo di Santa Maria Capua Vetere",
+          "address": "Vico Mitreo, Santa Maria Capua Vetere",
+          "source": "https://cultura.gov.it/luogo/mitreo-di-santa-maria-capua-vetere",
+          "coordinateSource": "https://www.openstreetmap.org/node/2404983450"
+        }
+      ],
+      "visitNote": "Both WWW Lite lists name the Mithraeum. The Ministry confirms it participates in Artecard and shares the Antica Capua circuit ticket. Visits require a reservation. The modern pass tables give the amphitheatre and archaeological museum separate rows.",
+      "visitSources": [
+        "https://cultura.gov.it/luogo/mitreo-di-santa-maria-capua-vetere",
+        "https://museicampania.cultura.gov.it/mitreo-di-santa-maria-capua-vetere-modalita-di-accesso-e-prenotazione/",
+        "https://new.campaniartecard.it/it/luoghi/reggia-di-caserta"
+      ],
+      "circuit": "Caserta and Antica Capua"
+    },
+    {
+      "id": "parco-archeologico-di-pompei",
+      "name": "Parco Archeologico di Pompei",
+      "shortName": "Pompeii Archaeological Park",
+      "description": "Walk the streets, houses and public squares of the Roman city buried by Vesuvius in AD 79.",
+      "regionOnly": true,
+      "area": "Vesuvian sites",
+      "locality": "Pompei",
+      "aliases": [
+        "Pompeii",
+        "Scavi di Pompei",
+        "Pompeii Express"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-pompei",
+      "points": [
+        {
+          "lat": 40.7474345,
+          "lon": 14.4852299,
+          "label": "Piazza Esedra · Artecard lane",
+          "address": "Piazza Porta Marina Inferiore, Pompei",
+          "source": "https://pompeiisites.org/info-per-la-visita/dove-siamo-e-come-raggiungerci/",
+          "coordinateSource": "https://www.openstreetmap.org/way/1551466751"
+        },
+        {
+          "lat": 40.7484812,
+          "lon": 14.4819266,
+          "label": "Porta Marina · other public entrance",
+          "address": "Via Villa dei Misteri, Pompei",
+          "source": "https://pompeiisites.org/info-per-la-visita/dove-siamo-e-come-raggiungerci/",
+          "coordinateSource": "https://www.openstreetmap.org/node/2482979591"
+        },
+        {
+          "lat": 40.7497718,
+          "lon": 14.4953119,
+          "label": "Piazza Anfiteatro · other public entrance",
+          "address": "Piazza Immacolata, Pompei",
+          "source": "https://pompeiisites.org/info-per-la-visita/dove-siamo-e-come-raggiungerci/",
+          "coordinateSource": "https://www.openstreetmap.org/node/317887158"
+        }
+      ],
+      "visitNote": "Piazza Esedra has a dedicated Artecard entrance. Bring ID for your named ticket. Your pass covers the ancient city. The suburban villas route costs €8 extra, payable by card at Porta Ercolano.",
+      "visitSources": [
+        "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/"
+      ]
+    },
+    {
+      "id": "scavi-di-oplontis",
+      "name": "Scavi di Oplontis",
+      "shortName": "Oplontis · Villa di Poppea",
+      "description": "Wall paintings and a large pool survive in a Roman villa at ancient Oplontis.",
+      "regionOnly": true,
+      "area": "Vesuvian sites",
+      "locality": "Torre Annunziata",
+      "aliases": [
+        "Villa Poppaea",
+        "Villa di Poppea"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/scavi-di-oplontis",
+      "points": [
+        {
+          "lat": 40.7575648,
+          "lon": 14.4524986,
+          "label": "Oplontis · Villa di Poppea",
+          "address": "Via Sepolcri, Torre Annunziata",
+          "source": "https://pompeiisites.org/info-per-la-visita/dove-siamo-e-come-raggiungerci/",
+          "coordinateSource": "https://www.openstreetmap.org/node/6886922104"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/luoghi/scavi-di-stabiae"
+      ],
+      "circuit": "Oplontis, Stabiae and Boscoreale"
+    },
+    {
+      "id": "parco-archeologico-di-ercolano",
+      "name": "Parco Archeologico di Ercolano",
+      "shortName": "Herculaneum Archaeological Park",
+      "description": "Vesuvius preserved the houses, timber and waterfront of ancient Herculaneum.",
+      "regionOnly": true,
+      "area": "Vesuvian sites",
+      "locality": "Ercolano",
+      "aliases": [
+        "Herculaneum",
+        "Ercolano"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-ercolano",
+      "points": [
+        {
+          "lat": 40.8058875,
+          "lon": 14.3490534,
+          "label": "Corso Resina entrance",
+          "address": "Corso Resina 187, Ercolano",
+          "source": "https://ercolano.cultura.gov.it/come-arrivare/",
+          "coordinateSource": "https://www.openstreetmap.org/node/3556050927"
+        },
+        {
+          "lat": 40.8039806,
+          "lon": 14.3479794,
+          "label": "Via dei Papiri Ercolanesi entrance",
+          "address": "Via dei Papiri Ercolanesi 19, Ercolano",
+          "source": "https://ercolano.cultura.gov.it/come-arrivare/",
+          "coordinateSource": "https://www.openstreetmap.org/node/3708188832"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "scavi-e-antiquarium-di-boscoreale",
+      "name": "Scavi e Antiquarium di Boscoreale",
+      "shortName": "Boscoreale · Antiquarium e Villa Regina",
+      "description": "A Roman farm and its adjoining museum show how people cultivated the land around Vesuvius.",
+      "regionOnly": true,
+      "area": "Vesuvian sites",
+      "locality": "Boscoreale",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/scavi-e-antiquarium-di-boscoreale",
+      "points": [
+        {
+          "lat": 40.7619854,
+          "lon": 14.4708265,
+          "label": "Boscoreale · Antiquarium e Villa Regina",
+          "address": "Viale Villa Regina 1, Boscoreale",
+          "source": "https://pompeiisites.org/info-per-la-visita/dove-siamo-e-come-raggiungerci/",
+          "coordinateSource": "https://www.openstreetmap.org/way/399887910"
+        }
+      ],
+      "visitNote": "The catalogue lists Boscoreale separately and the park offers its own admission. The Pompeii suburban-villa route also reaches Villa Regina and the Antiquarium, but the Pompeii route supplement is a different ticket.",
+      "visitSources": [
+        "https://pompeiisites.org/info-per-la-visita/orari-e-tariffe/",
+        "https://pompeiisites.org/boscoreale/antiquarium-boscoreale/",
+        "https://new.campaniartecard.it/it/luoghi/scavi-di-stabiae"
+      ],
+      "circuit": "Oplontis, Stabiae and Boscoreale"
+    },
+    {
+      "id": "scavi-di-stabiae",
+      "name": "Scavi di Stabiae",
+      "shortName": "Ville di Stabiae",
+      "description": "Two Roman villas on the Varano plateau preserve frescoes and rooms overlooking the Bay of Naples.",
+      "regionOnly": true,
+      "area": "Vesuvian sites",
+      "locality": "Castellammare di Stabia",
+      "aliases": [
+        "Stabia",
+        "Villa Arianna",
+        "Villa San Marco"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/scavi-di-stabiae",
+      "points": [
+        {
+          "lat": 40.7029563,
+          "lon": 14.4993069,
+          "label": "Villa San Marco",
+          "address": "Via Passeggiata Archeologica, Castellammare di Stabia",
+          "source": "https://pompeiisites.org/info-per-la-visita/dove-siamo-e-come-raggiungerci/",
+          "coordinateSource": "https://www.openstreetmap.org/node/6893396802"
+        },
+        {
+          "lat": 40.6997509,
+          "lon": 14.4924976,
+          "label": "Villa Arianna",
+          "address": "Via Passeggiata Archeologica, Castellammare di Stabia",
+          "source": "https://pompeiisites.org/info-per-la-visita/dove-siamo-e-come-raggiungerci/",
+          "coordinateSource": "https://www.openstreetmap.org/way/150364345"
+        }
+      ],
+      "visitNote": "One issuer listing covers two distinct public villas, Villa San Marco and Villa Arianna. The park gives free general admission to both. The Museo Archeologico di Stabia at the Reggia di Quisisana is a separate ticketed site and has no separate modern Lite row.",
+      "visitSources": [
+        "https://pompeiisites.org/info-per-la-visita/orari-e-tariffe/",
+        "https://new.campaniartecard.it/it/luoghi/scavi-di-stabiae"
+      ],
+      "circuit": "Oplontis, Stabiae and Boscoreale"
+    },
+    {
+      "id": "certosa-di-san-lorenzo",
+      "name": "Certosa di San Lorenzo",
+      "shortName": "Certosa di San Lorenzo",
+      "description": "The vast Carthusian monastery has monumental cloisters, a church and the former monks’ quarters.",
+      "regionOnly": true,
+      "area": "Padula & Vallo di Diano",
+      "locality": "Padula",
+      "aliases": [
+        "Padula Charterhouse"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/certosa-di-san-lorenzo",
+      "points": [
+        {
+          "lat": 40.3357277,
+          "lon": 15.6520915,
+          "label": "Certosa di San Lorenzo",
+          "address": "Viale Certosa 1, Padula",
+          "source": "https://www.padula.eu/biglietti/",
+          "coordinateSource": "https://www.openstreetmap.org/node/3027599037"
+        }
+      ],
+      "visitNote": "Part of the four-site Padula minicircuit, with the Certosa, Casa Museo Joe Petrosino, Battistero di San Giovanni in Fonte and Museo Civico Multimediale. Each has its own entry in both modern Lite tables.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/luoghi/casa-museo-joe-petrosino",
+        "https://new.campaniartecard.it/it/luoghi/certosa-di-san-lorenzo"
+      ],
+      "circuit": "Padula"
+    },
+    {
+      "id": "museo-civico-multimediale-di-padula",
+      "name": "Museo Civico Multimediale di Padula",
+      "shortName": "Museo Civico Multimediale di Padula",
+      "description": "Interactive exhibits follow the history of Padula and the surrounding Vallo di Diano.",
+      "regionOnly": true,
+      "area": "Padula & Vallo di Diano",
+      "locality": "Padula",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "goldy": "discount",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-civico-multimediale-di-padula",
+      "points": [
+        {
+          "lat": 40.3409366,
+          "lon": 15.658877,
+          "label": "Museo Civico Multimediale di Padula",
+          "address": "Largo Municipio 8, Padula",
+          "source": "https://www.padula.eu/biglietti/",
+          "coordinateSource": "https://www.openstreetmap.org/node/13180276455"
+        }
+      ],
+      "visitNote": "Part of the four-site Padula minicircuit, with the Certosa, Casa Museo Joe Petrosino, Battistero di San Giovanni in Fonte and Museo Civico Multimediale. Each has its own entry in both modern Lite tables.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/luoghi/casa-museo-joe-petrosino",
+        "https://new.campaniartecard.it/it/luoghi/certosa-di-san-lorenzo"
+      ],
+      "circuit": "Padula"
+    },
+    {
+      "id": "battistero-di-san-giovanni-in-fonte",
+      "name": "Battistero di San Giovanni in Fonte",
+      "shortName": "Battistero di San Giovanni in Fonte",
+      "description": "A natural spring feeds the baptismal font of this early Christian building outside Padula.",
+      "regionOnly": true,
+      "area": "Padula & Vallo di Diano",
+      "locality": "Padula",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "goldy": "discount",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/battistero-di-san-giovanni-in-fonte",
+      "points": [
+        {
+          "lat": 40.3537741,
+          "lon": 15.6353582,
+          "label": "Battistero di San Giovanni in Fonte",
+          "address": "Via San Giovanni, località Fonti, Padula",
+          "source": "https://comune.padula.sa.it/vivere-il-comune/luoghi/il-battistero-di-san-giovanni-in-fonte/",
+          "coordinateSource": "https://www.openstreetmap.org/way/177926004"
+        }
+      ],
+      "visitNote": "Part of the four-site Padula minicircuit, with the Certosa, Casa Museo Joe Petrosino, Battistero di San Giovanni in Fonte and Museo Civico Multimediale. Each has its own entry in both modern Lite tables.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/luoghi/casa-museo-joe-petrosino",
+        "https://new.campaniartecard.it/it/luoghi/certosa-di-san-lorenzo"
+      ],
+      "circuit": "Padula"
+    },
+    {
+      "id": "casa-museo-joe-petrosino",
+      "name": "Casa Museo Joe Petrosino",
+      "shortName": "Casa Museo Joe Petrosino",
+      "description": "The New York detective’s birthplace tells the story of his life and investigations.",
+      "regionOnly": true,
+      "area": "Padula & Vallo di Diano",
+      "locality": "Padula",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "discount",
+        "campania7": "included",
+        "gold": "discount",
+        "goldy": "discount"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/casa-museo-joe-petrosino",
+      "points": [
+        {
+          "lat": 40.3393675,
+          "lon": 15.6584211,
+          "label": "Casa Museo Joe Petrosino",
+          "address": "Largo Giuseppe Petrosino 6, Padula",
+          "source": "https://www.padula.eu/sistema-museo/la-casa-museo-di-joe-petrosino/",
+          "coordinateSource": "https://www.openstreetmap.org/node/13178707366"
+        }
+      ],
+      "visitNote": "Part of the four-site Padula minicircuit, with the Certosa, Casa Museo Joe Petrosino, Battistero di San Giovanni in Fonte and Museo Civico Multimediale. Each has its own entry in both modern Lite tables.",
+      "visitSources": [
+        "https://new.campaniartecard.it/it/luoghi/casa-museo-joe-petrosino",
+        "https://new.campaniartecard.it/it/luoghi/certosa-di-san-lorenzo"
+      ],
+      "circuit": "Padula"
+    },
+    {
+      "id": "grotte-di-pertosa-auletta",
+      "name": "Grotte di Pertosa-Auletta",
+      "shortName": "Grotte di Pertosa-Auletta",
+      "description": "An underground river runs through these limestone caves in the Alburni mountains.",
+      "regionOnly": true,
+      "area": "Padula & Vallo di Diano",
+      "locality": "Pertosa",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/grotte-di-pertosa-auletta",
+      "points": [
+        {
+          "lat": 40.537075,
+          "lon": 15.4549326,
+          "label": "Grotte di Pertosa-Auletta · ticket office",
+          "address": "Via Muraglione 18/20, Pertosa",
+          "source": "https://www.comune.pertosa.sa.it/schedaLuogo/20",
+          "coordinateSource": "https://www.openstreetmap.org/node/13140694712"
+        }
+      ],
+      "visitNote": "Cave visits have fixed departure times. The venue recommends booking ahead.",
+      "visitSources": []
+    },
+    {
+      "id": "parco-archeologico-di-paestum",
+      "name": "Parco Archeologico di Paestum",
+      "shortName": "Paestum · Templi e Museo",
+      "description": "Three Greek temples stand in the ancient city, with finds from its sanctuaries and tombs in the nearby museum.",
+      "regionOnly": true,
+      "area": "Paestum & Cilento",
+      "locality": "Capaccio Paestum",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-paestum",
+      "points": [
+        {
+          "lat": 40.4201976,
+          "lon": 15.0065337,
+          "label": "Porta Principale · archaeological park",
+          "address": "Via Magna Graecia, opposite the Temple of Neptune, Capaccio Paestum",
+          "source": "https://parchipaestumvelia.cultura.gov.it/info-biglietti/",
+          "coordinateSource": "https://www.openstreetmap.org/node/1050494478"
+        },
+        {
+          "lat": 40.4234067,
+          "lon": 15.0074939,
+          "label": "Museo Archeologico Nazionale di Paestum",
+          "address": "Via Magna Graecia 919, Capaccio Paestum",
+          "source": "https://parchipaestumvelia.cultura.gov.it/info-biglietti/",
+          "coordinateSource": "https://www.openstreetmap.org/way/107830986"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "parco-archeologico-di-velia",
+      "name": "Parco Archeologico di Velia",
+      "shortName": "Parco Archeologico di Velia",
+      "description": "The ancient Greek city of Elea preserves streets, fortifications and the arched Porta Rosa.",
+      "regionOnly": true,
+      "area": "Paestum & Cilento",
+      "locality": "Ascea",
+      "aliases": [
+        "Elea"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-velia",
+      "points": [
+        {
+          "lat": 40.1589749,
+          "lon": 15.15711,
+          "label": "Parco Archeologico di Velia",
+          "address": "Piazzale Amedeo Maiuri, Ascea Marina, Ascea",
+          "source": "https://parchipaestumvelia.cultura.gov.it/info-biglietti/",
+          "coordinateSource": "https://www.openstreetmap.org/way/217694504"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "museo-archeologico-nazionale-di-volcei-marcello-gigante",
+      "name": "Museo Archeologico Nazionale di Volcei \"Marcello Gigante\"",
+      "shortName": "Museo di Volcei · Marcello Gigante",
+      "description": "Finds from ancient Volcei are displayed in the former Augustinian convent beside the town hall.",
+      "regionOnly": true,
+      "area": "Buccino",
+      "locality": "Buccino",
+      "aliases": [
+        "Buccino"
+      ],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-archeologico-nazionale-di-volcei-marcello-gigante",
+      "points": [
+        {
+          "lat": 40.632723,
+          "lon": 15.370112,
+          "label": "Museo di Volcei · Marcello Gigante",
+          "address": "Piazza Municipio 1, Buccino",
+          "source": "https://www.comune.buccino.sa.it/schedaLuogo/14",
+          "coordinateSource": "https://www.comune.buccino.sa.it/schedaLuogo/14"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "area-archeologica-arco-del-sacramento",
+      "name": "Area Archeologica Arco del Sacramento",
+      "shortName": "Arco del Sacramento",
+      "description": "The remains of a Roman arch and excavated city block lie beside Benevento’s cathedral.",
+      "regionOnly": true,
+      "area": "Benevento",
+      "locality": "Benevento",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/area-archeologica-arco-del-sacramento",
+      "points": [
+        {
+          "lat": 41.1310384,
+          "lon": 14.7736074,
+          "label": "Arco del Sacramento",
+          "address": "Via Carlo Torre, Benevento",
+          "source": "https://new.campaniartecard.it/it/luoghi/area-archeologica-arco-del-sacramento",
+          "coordinateSource": "https://www.openstreetmap.org/way/228486757"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": [],
+      "notes": [
+        "The current Gold Giovani pass table lists this site in both categories. Its individual Artecard page and the older Gold Giovani table both list it as included; both Lite tables unambiguously include it."
+      ]
+    },
+    {
+      "id": "museo-del-sannio",
+      "name": "Museo del Sannio",
+      "shortName": "Museo del Sannio",
+      "description": "The galleries and the cloister of Santa Sofia trace the region’s history from prehistory onwards.",
+      "regionOnly": true,
+      "area": "Benevento",
+      "locality": "Benevento",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-del-sannio",
+      "points": [
+        {
+          "lat": 41.1309943,
+          "lon": 14.7807135,
+          "label": "Museo del Sannio",
+          "address": "Piazza Giacomo Matteotti 1, Santa Sofia, Benevento",
+          "source": "https://retemuseale.provincia.benevento.it/museo-del-sannio",
+          "coordinateSource": "https://new.campaniartecard.it/it/luoghi/museo-del-sannio"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "museo-arcos",
+      "name": "Museo ARCOS",
+      "shortName": "Museo ARCOS",
+      "description": "Below Palazzo del Governo, the museum displays objects from Benevento’s ancient cult of Isis.",
+      "regionOnly": true,
+      "area": "Benevento",
+      "locality": "Benevento",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-arcos",
+      "points": [
+        {
+          "lat": 41.1298206,
+          "lon": 14.7812874,
+          "label": "Museo ARCOS",
+          "address": "Corso Giuseppe Garibaldi, Palazzo del Governo, Benevento",
+          "source": "https://retemuseale.provincia.benevento.it/museo-arcos",
+          "coordinateSource": "https://www.openstreetmap.org/node/2345310325"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "museo-dell-arco-di-traiano",
+      "name": "Museo dell’Arco di Traiano",
+      "shortName": "Museo dell’Arco di Traiano",
+      "description": "A multimedia installation in Sant’Ilario explains the carved scenes on Trajan’s nearby triumphal arch.",
+      "regionOnly": true,
+      "area": "Benevento",
+      "locality": "Benevento",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-dell-arco-di-traiano",
+      "points": [
+        {
+          "lat": 41.1330734,
+          "lon": 14.779567,
+          "label": "Museo dell’Arco di Traiano",
+          "address": "Via San Pasquale, Sant’Ilario a Port’Aurea, Benevento",
+          "source": "https://retemuseale.provincia.benevento.it/complesso-monumentale-di-santilario",
+          "coordinateSource": "https://www.openstreetmap.org/way/188278621"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "museo-diocesano-di-benevento-e-percorso-archeologico-ipogeo",
+      "name": "Museo Diocesano di Benevento e percorso archeologico ipogeo",
+      "shortName": "Museo Diocesano e Percorso Ipogeo",
+      "description": "An underground route reveals parts of the medieval basilica and the archaeology beneath the cathedral.",
+      "regionOnly": true,
+      "area": "Benevento",
+      "locality": "Benevento",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/museo-diocesano-di-benevento-e-percorso-archeologico-ipogeo",
+      "points": [
+        {
+          "lat": 41.1311717,
+          "lon": 14.7744166,
+          "label": "Museo Diocesano e Percorso Ipogeo",
+          "address": "Piazza Orsini 33, Benevento",
+          "source": "https://fondazionebonazzi.it/museo-diocesano",
+          "coordinateSource": "https://www.openstreetmap.org/node/3194230769"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "teatro-romano-di-benevento",
+      "name": "Teatro Romano di Benevento",
+      "shortName": "Teatro Romano di Benevento",
+      "description": "The surviving tiers of Beneventum’s Roman theatre curve around a stage still used for performances.",
+      "regionOnly": true,
+      "area": "Benevento",
+      "locality": "Benevento",
+      "aliases": [],
+      "modern": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/teatro-romano-di-benevento",
+      "points": [
+        {
+          "lat": 41.1305086,
+          "lon": 14.7711243,
+          "label": "Teatro Romano di Benevento",
+          "address": "Piazza Ponzio Telesino, Benevento",
+          "source": "https://cultura.gov.it/luogo/teatro-romano-di-benevento",
+          "coordinateSource": "https://www.openstreetmap.org/way/373842945"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
+    },
+    {
+      "id": "hortus-conclusus",
+      "name": "Hortus Conclusus",
+      "shortName": "Hortus Conclusus",
+      "description": "Mimmo Paladino’s sculptures occupy the garden of a former Dominican convent.",
+      "regionOnly": true,
+      "area": "Benevento",
+      "locality": "Benevento",
+      "aliases": [],
+      "modern": {
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "legacy": {
+        "campania3": "included",
+        "campania3y": "included",
+        "campania7": "included",
+        "gold": "included",
+        "goldy": "included",
+        "lite": "included",
+        "litey": "included"
+      },
+      "url": "https://new.campaniartecard.it/it/luoghi/hortus-conclusus",
+      "points": [
+        {
+          "lat": 41.1297817,
+          "lon": 14.7799013,
+          "label": "Hortus Conclusus",
+          "address": "Vico Noce 39, Benevento",
+          "source": "https://new.campaniartecard.it/it/luoghi/hortus-conclusus",
+          "coordinateSource": "https://www.openstreetmap.org/way/192487872"
+        }
+      ],
+      "visitNote": "",
+      "visitSources": []
     }
-  ]
+  ],
+  "circuits": {
+    "Campi Flegrei": {
+      "ids": [
+        "parco-archeologico-delle-terme-di-baia",
+        "anfiteatro-flavio-di-pozzuoli",
+        "parco-archeologico-di-cuma",
+        "museo-archeologico-dei-campi-flegrei-nel-castello-di-baia"
+      ],
+      "additional_components": [],
+      "entry_rule": "The issuer describes one available pass admission for the group, with two consecutive days to visit.",
+      "source": "https://new.campaniartecard.it/it/luoghi/parco-archeologico-di-cuma"
+    },
+    "Padula": {
+      "ids": [
+        "certosa-di-san-lorenzo",
+        "battistero-di-san-giovanni-in-fonte",
+        "casa-museo-joe-petrosino",
+        "museo-civico-multimediale-di-padula"
+      ],
+      "additional_components": [],
+      "entry_rule": "The issuer describes one available pass admission for the group, with two consecutive days to visit.",
+      "source": "https://new.campaniartecard.it/it/luoghi/certosa-di-san-lorenzo"
+    },
+    "Oplontis, Stabiae and Boscoreale": {
+      "ids": [
+        "scavi-di-oplontis",
+        "scavi-di-stabiae",
+        "scavi-e-antiquarium-di-boscoreale"
+      ],
+      "additional_components": [],
+      "entry_rule": "The issuer describes one available pass admission for the group, with two consecutive days to visit.",
+      "source": "https://new.campaniartecard.it/it/luoghi/scavi-di-stabiae"
+    },
+    "Caserta and Antica Capua": {
+      "ids": [
+        "reggia-di-caserta",
+        "anfiteatro-campano",
+        "museo-archeologico-dell-antica-capua",
+        "mitreo-di-santa-maria-capua-vetere"
+      ],
+      "additional_components": [
+        "Museo dei Gladiatori, adjacent to the amphitheatre"
+      ],
+      "entry_rule": "The issuer describes one available pass admission for the group, with two consecutive days to visit.",
+      "source": "https://new.campaniartecard.it/it/luoghi/reggia-di-caserta"
+    }
+  }
 }

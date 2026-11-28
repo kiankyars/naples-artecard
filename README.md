@@ -1,19 +1,21 @@
-# Naples Artecard map
+# Campania Artecard map
 
-A personal map of the museums, churches, archaeological sites and other places in Naples covered by an Artecard.
+[Open the map](https://kiankyars.github.io/naples-artecard/) · [Open Pompeii on 365 Lite](https://kiankyars.github.io/naples-artecard/?pass=lite&place=parco-archeologico-di-pompei)
 
-[Open the map](https://kiankyars.github.io/naples-artecard/)
+The map opens on the **Campania Artecard 365 Lite** and shows its destinations across the region, including Pompeii, Herculaneum, the Royal Palace of Caserta, Paestum and Velia. The youth Lite pass has its own regional list. The other seven pass views cover Naples and Pietrarsa at the Naples–Portici boundary.
 
-Choose the Artecard you hold, then filter by included visits or discounts. Select a place to see its visitor entrance, admission source and walking directions. For a venue with several public sites, use the entrance selector. Bookmarks are stored only in your browser.
+Search for a town or site, or filter by area and admission type. Select a place to see the visitor entrance, directions and admission source. Where a venue has multiple public entrances or sites, each has its own pin. Saved places stay in your browser.
 
 ## Coverage
 
-The map follows the Naples destinations in nine Napoli and Campania Artecard products. The venue directory combines the current pass lists, earlier official listings and directly published admission rules. Entries found only in earlier listings are marked for confirmation. Pietrarsa is included at the eastern city boundary. The guide was checked on 28 November 2026.
+The issuer advertises 34 sites on the standard Lite pass. Its current itemised catalogue names 39 places, some of which share a circuit. All 39 appear on the map. The earlier catalogue also names the Mithraeum at Santa Maria Capua Vetere. Additional discounts confirmed by venues are identified separately from included visits. The guide was checked on 28 November 2026.
 
-[Current official Napoli pass](https://new.campaniartecard.it/it/pass/napoli-artecard) · [Earlier official Napoli pass list](https://www.campaniartecard.it/napoli-3-giorni/) · [All official passes](https://new.campaniartecard.it/it/pass)
+[Standard Lite pass and named places](https://new.campaniartecard.it/it/pass/campania-artecard-365-lite) · [Youth Lite pass](https://new.campaniartecard.it/it/pass/campania-artecard-365-lite-giovani) · [Earlier official Lite list](https://www.campaniartecard.it/365-lite/) · [All official passes](https://new.campaniartecard.it/it/pass)
 
 ## Map and sources
 
-Venue data, individual pass entitlements, entrance coordinates and source links are in [data.json](data.json). The city basemap is hosted with the site. Cartography uses a locally styled version of OpenFreeMap’s Positron, with OpenMapTiles vector data derived from © OpenStreetMap contributors under ODbL. [OpenStreetMap copyright](https://www.openstreetmap.org/copyright) · [OpenFreeMap](https://openfreemap.org/) · [Style and typeface licences](cartography/LICENSE.md)
+The [venue data](data.json) contains individual pass listings, visitor entrances, coordinates and sources. The basemap uses a local adaptation of OpenFreeMap’s Positron, with OpenMapTiles vector data derived from © OpenStreetMap contributors under ODbL. [OpenStreetMap copyright](https://www.openstreetmap.org/copyright) · [OpenFreeMap](https://openfreemap.org/) · [Cartography credits and licences](cartography/LICENSE.md)
 
-The site is buildless. Serve the repository root with a static HTTP server or GitHub Pages.
+Run `python3 scripts/check-lite.py` to compare both regional map lists against the issuer’s current catalogue.
+
+Serve the repository root with any static HTTP server or GitHub Pages.

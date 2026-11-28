@@ -63,3 +63,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Campania overview
+
+Regional vector tiles and the accompanying rendered WebP overview use the 22 November 2026 OpenFreeMap planet build, OpenMapTiles and © OpenStreetMap contributors. The regional vector files contain the layers and properties used in this map's style and are gzip-compressed. The interactive map displays attribution for both the detailed vector view and the Leaflet overview. Street detail outside the local coverage uses the same OpenFreeMap source or, in Leaflet, live OpenStreetMap tiles.
+
+[OpenStreetMap copyright and ODbL](https://www.openstreetmap.org/copyright) · [OpenFreeMap](https://openfreemap.org/) · [OpenMapTiles](https://openmaptiles.org/)

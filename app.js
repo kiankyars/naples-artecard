@@ -15,10 +15,13 @@ function button(text, cls, run) {
 }
 const clean = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, ' ').trim();
 const titles = {napoli3:'Napoli · 3 days',napoli3y:'Napoli · 3 days · Youth',campania3:'Campania · 3 days',campania3y:'Campania · 3 days · Youth',campania7:'Campania · 7 days',gold:'365 Gold',goldy:'365 Gold · Youth',lite:'365 Lite',litey:'365 Lite · Youth'};
+const litePass = () => pass === 'lite' || pass === 'litey';
+let area = '';
 let db, map, pass, matched = [], filter = 'all', savedOnly = false, selection, pointIndex = 0, userPoint, frame = 0, signature = '', timer;
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem('napoli-artecard-saved') || '[]')); } catch {}
 function admission(v) {
+  if (v.regionOnly && !litePass()) return null;
   const table = v.operator_override?.[pass] || v.modern[pass] || v.legacy[pass];
   if (!table) return null;
   const legacyOnly = !v.operator_override?.[pass] && !v.modern[pass];
@@ -32,7 +35,7 @@ function notice(msg) {
 }
 function setUrl() {
   const url = new URL(location.href);
-  for (const [key,val] of [['pass',pass === 'napoli3' ? null : pass],['place',selection?.id],['entrance',pointIndex ? String(pointIndex+1) : null]]) {
+  for (const [key,val] of [['pass',pass === 'lite' && !selection ? null : pass],['place',selection?.id],['entrance',pointIndex ? String(pointIndex+1) : null]]) {
     if (val) url.searchParams.set(key,val); else url.searchParams.delete(key);
   }
   history.replaceState(null,'',url);
@@ -65,19 +68,28 @@ const rules = {
   litey: '1 included visit per eligible site each year.'
 };
 function updateList(refit = true) {
-  $('rule').textContent = rules[pass];
+  const regional = litePass();
+  $('rule').textContent = regional ? 'Across Campania · '+rules[pass] : 'Naples city guide · '+rules[pass];
+  $('area-control').hidden = !regional;
+  $('shortcut-name').textContent = regional ? 'Pompeii' : 'Centro storico';
+  $('centre').title = regional ? 'Show Pompeii Archaeological Park' : 'Zoom to the historic centre of Naples';
   const query = clean($('search').value).split(/\s+/).filter(Boolean);
   matched = db.venues.filter(v => {
     const rule = admission(v);
-    return rule && (filter === 'all' || filter === rule.type) && (!savedOnly || saved.has(v.id)) && query.every(word => v.searchText.includes(word));
+    return rule && (!regional || !area || v.area === area) && (filter === 'all' || filter === rule.type) && (!savedOnly || saved.has(v.id)) && query.every(word => v.searchText.includes(word));
   });
+  if (regional) {
+    const first = ['parco-archeologico-di-pompei', 'parco-archeologico-di-ercolano', 'reggia-di-caserta', 'parco-archeologico-di-paestum'];
+    const rank = v => first.includes(v.id) ? first.indexOf(v.id) : first.length;
+    matched.sort((a,b) => rank(a)-rank(b) || a.area.localeCompare(b.area) || info(a).localeCompare(info(b)));
+  }
   if (selection && !matched.includes(selection)) closeDetail();
   const frag = document.createDocumentFragment();
   for (const v of matched) {
     const a = admission(v), row = button('', 'row '+a.type+(v===selection?' active':''), () => selectPlace(v,0,true));
     row.dataset.place = v.id;
     row.append(el('span','idx',v.number));
-    const wrap = el('span');wrap.append(el('span','top',info(v)),el('small','',v.points[0].address.replace(/,?\s*\b(801\d\d\s+)?Napoli\b.*$/i,'')));
+    const wrap = el('span');wrap.append(el('span','top',info(v)),el('small','',regional ? (v.locality || 'Napoli')+' · '+(a.type==='included'?'Included visit':'Reduced ticket') : v.points[0].address.replace(/,?\s*\b(801\d\d\s+)?Napoli\b.*$/i,'')));
     if (v.closed || a.legacyOnly) wrap.append(el('span','weak',v.closed ? 'Temporarily closed' : 'Earlier listing · confirm before visiting'));
     row.append(wrap);frag.append(row);
   }
@@ -85,7 +97,7 @@ function updateList(refit = true) {
   $('list').replaceChildren(frag);
   $('count').textContent = matched.length+' '+(matched.length===1?'place':'places')+' · '+allPoints().length+' map '+(allPoints().length===1?'pin':'pins');
   refreshSavedButton();
-  $('reset').hidden = !($('search').value || filter !== 'all' || savedOnly);
+  $('reset').hidden = !($('search').value || filter !== 'all' || savedOnly || area);
   document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter === filter)));
   signature = ''; scheduleMarkers();
   if (refit && matched.length && map) map.fit(allPoints());
@@ -111,12 +123,13 @@ function drawDetail() {
   }
   panel.append(el('p','address',point.address));
   if (v.visitNote) panel.append(el('p',v.closed?'caution':'',v.visitNote));
+  if (v.circuit) panel.append(el('p','',v.circuit+' circuit: one admission covers the participating sites over two consecutive days.'));
   if (rule.legacyOnly) panel.append(el('p','caution','Artecard lists this benefit in its earlier pass guide. Confirm with the venue before making the trip.'));
   const row=el('div','action-row');
-  row.append(link('Walking directions','https://www.google.com/maps/dir/?api=1&travelmode=walking&destination='+point.lat+','+point.lon),button(saved.has(v.id)?'Saved ✓':'Save place','',()=>savePlace(v)));
+  row.append(link(v.regionOnly ? 'Get directions' : 'Walking directions','https://www.google.com/maps/dir/?api=1&'+(v.regionOnly?'':'travelmode=walking&')+'destination='+point.lat+','+point.lon),button(saved.has(v.id)?'Saved ✓':'Save place','',()=>savePlace(v)));
   panel.append(row);
   const sources=el('div','small-links'),seen=new Set();
-  for(const [name,url] of [['Admission terms',rule.url],['Venue details',v.url],['Visitor information',v.visitSources?.[0]],['Entrance details',point.source]]) {
+  for(const [name,url] of [['Admission terms',rule.url],['Venue details',v.url],['Visitor information',v.visitSources?.[0]],['Entrance details',point.source],['Circuit details',db.circuits?.[v.circuit]?.source]]) {
     if(url && !seen.has(url)){seen.add(url);sources.append(link(name,url));}
   }
   panel.append(sources);panel.hidden=false;
@@ -164,29 +177,55 @@ function drawMarkers() {
 }
 function guide() {
   const p=db.passes[pass], body=$('guide-body');
-  body.replaceChildren(el('h3','',titles[pass]),el('p','',p.rule),link('Official pass details',p.url),el('h3','','Reading the map'),el('p','','Red circles are places eligible for an included visit. Blue squares offer a reduced ticket. Green groups show how many entrances are close together. Select a group to zoom in.'),el('p','','Some venues have several entrances or distinct visitor sites. Each has its own pin and walking directions.'),el('h3','','Sources'),el('p','','Coverage comes from the two official Artecard catalogues and venue ticket offices. An earlier listing is flagged when it is the only source for a benefit.'),link('Earlier Artecard pass guide',p.legacy_url),el('h3','','Map credits'),el('p','sub','Naples street data © OpenStreetMap contributors. OpenFreeMap and OpenMapTiles cartography, adapted from Positron by Stamen and Paul Norman for CARTO.'),link('Cartography credits and licences','https://github.com/kiankyars/naples-artecard/blob/main/cartography/LICENSE.md'),el('p','sub','Checked 28 November 2026. Saved places stay in this browser.'));
+  body.replaceChildren(el('h3','',titles[pass]),el('p','',p.rule),link('Official pass details',p.url),el('h3','','Reading the map'),el('p','','Red circles are places eligible for an included visit. Blue squares offer a reduced ticket. Green groups show how many entrances are close together. Select a group to zoom in.'),el('p','','Some venues have several entrances or distinct visitor sites. Each has its own pin and walking directions.'),el('h3','','Sources'),el('p','','Coverage comes from the two official Artecard catalogues and venue ticket offices. An earlier listing is flagged when it is the only source for a benefit.'),link('Earlier Artecard pass guide',p.legacy_url),el('h3','','Map credits'),el('p','sub','Street data © OpenStreetMap contributors. OpenFreeMap and OpenMapTiles cartography, adapted from Positron by Stamen and Paul Norman for CARTO.'),link('Cartography credits and licences','https://github.com/kiankyars/naples-artecard/blob/main/cartography/LICENSE.md'),el('p','sub','Checked 28 November 2026. Saved places stay in this browser.'));
+  if (litePass()) {
+    const rulesParagraph = body.children[1];
+    const listingNote = db.passes[pass].listNote;
+    if (listingNote) rulesParagraph.after(el('p','sub',listingNote));
+  }
   $('guide').showModal();
 }
 async function start(){
   const response=await fetch('data.json');if(!response.ok)throw Error('Catalogue unavailable');
   db=await response.json();const params=new URLSearchParams(location.search);
-  pass=Object.hasOwn(db.passes,params.get('pass'))?params.get('pass'):'napoli3';
-  $('pass').replaceChildren(...Object.keys(db.passes).map(id=>{const o=el('option','',titles[id]);o.value=id;return o;}));$('pass').value=pass;
-  db.venues.forEach((v,i)=>{v.number=String(i+1).padStart(2,'0');v.searchText=clean([v.name,info(v),v.description,...v.points.map(p=>p.address+' '+p.label)].join(' '));});
-  $('pass').onchange=()=>{pass=$('pass').value;closeDetail();updateList();};
+  // Original Naples venue links omitted the pass parameter for the city pass.
+  const initialVenue = db.venues.find(v=>v.id===params.get('place'));
+  const previousCityLink = initialVenue && !initialVenue.regionOnly && !params.has('pass');
+  pass=Object.hasOwn(db.passes,params.get('pass'))?params.get('pass'):(previousCityLink?'napoli3':'lite');
+  const group=(label,ids)=>{
+    const group=el('optgroup');group.label=label;
+    for(const id of ids){const opt=el('option','',titles[id]);opt.value=id;group.append(opt);}
+    return group;
+  };
+  $('pass').replaceChildren(group('Campania-wide map',['lite','litey']),group('Naples city guide',Object.keys(db.passes).filter(id=>id!=='lite' && id!=='litey')));
+  $('pass').value=pass;
+  db.venues.forEach((v,i)=>{
+    v.area ||= 'Naples';v.number=String(i+1).padStart(2,'0');
+    v.searchText=clean([v.name,info(v),v.description,v.area,v.locality || 'Napoli',...(v.aliases || []),...v.points.map(p=>p.address+' '+p.label)].join(' '));
+  });
+  for (const label of [...new Set(db.venues.map(v=>v.area))].sort()) {
+    const option=el('option','',label);option.value=label;$('area').append(option);
+  }
+  $('area').onchange=()=>{area=$('area').value;closeDetail();updateList();};
+  $('pass').onchange=()=>{pass=$('pass').value;area='';$('area').value='';closeDetail();updateList();};
   $('search').oninput=()=>{closeDetail();updateList();};
   $('saved-filter').onclick=()=>{savedOnly=!savedOnly;closeDetail();updateList();};
   document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;closeDetail();updateList();});
-  $('reset').onclick=()=>{filter='all';savedOnly=false;$('search').value='';closeDetail();updateList();};
+  $('reset').onclick=()=>{filter='all';savedOnly=false;area='';$('area').value='';$('search').value='';closeDetail();updateList();};
   $('fit').onclick=()=>{closeDetail();if(matched.length)map?.fit(allPoints());};
-  $('centre').onclick=()=>{closeDetail();map?.focus(40.85015,14.2560,15);};
+  $('centre').onclick=()=>{
+    if (!litePass()) {closeDetail();map?.focus(40.85015,14.2560,15);return;}
+    const pompeii=db.venues.find(v=>v.id==='parco-archeologico-di-pompei');
+    if (!matched.includes(pompeii)) $('reset').click();
+    selectPlace(pompeii);
+  };
   $('plus').onclick=()=>map?.zoomBy(1);$('minus').onclick=()=>map?.zoomBy(-1);
   $('locate').onclick=()=>{
     if(!navigator.geolocation){notice('This browser cannot access your location.');return;}
     notice('Finding your location…');
     navigator.geolocation.getCurrentPosition(pos=>{
       const {latitude:lat,longitude:lon}=pos.coords;
-      if(lat<40.68 || lat>41 || lon<14 || lon>14.5){notice('Your current location is outside the Naples map.');return;}
+      if(lat<39.90 || lat>41.55 || lon<13.68 || lon>15.85){notice('Your location is outside the Campania map.');return;}
       closeDetail();userPoint={lat,lon};map?.focus(lat,lon,15);scheduleMarkers();notice('Your location is shown in blue.');
     },()=>notice('Location unavailable. You can still choose a place on the map.'),{timeout:10000});
   };

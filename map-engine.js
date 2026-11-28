@@ -11,6 +11,18 @@ async function read(url, signal, type) {
   return type === 'json' ? response.json() : response.arrayBuffer();
 }
 
+async function readTile(url, signal) {
+  const data = await read(url, signal);
+  const bytes = new Uint8Array(data);
+  if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return data;
+  const stream = new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'));
+  return new Response(stream).arrayBuffer();
+}
+
+function containsTile(rect, x, y) {
+  return rect && x >= rect[0] && x <= rect[2] && y >= rect[1] && y <= rect[3];
+}
+
 function installProtocols(gl) {
   if (registeredProtocols) return registeredProtocols;
   registeredProtocols = read(new URL('cartography/bounds.json', assets), undefined, 'json').then(bounds => {
@@ -26,11 +38,11 @@ function installProtocols(gl) {
     gl.addProtocol('napoli', async ({ url }, controller) => {
       const [z, x, y] = url.slice('napoli://'.length).split('/').map(Number);
       const rect = bounds[z];
-      const isLocal = rect && x >= rect[0] && x <= rect[2] && y >= rect[1] && y <= rect[3];
+      const isLocal = containsTile(rect, x, y);
       const tile = isLocal
         ? new URL(`cartography/tiles/${z}/${x}/${y}.pbf`, assets)
         : (await getRemoteTemplate()).replace('{z}', z).replace('{x}', x).replace('{y}', y);
-      return { data: await read(tile, controller.signal) };
+      return { data: await readTile(tile, controller.signal) };
     });
     const glyphRanges = new Set([0, 256, 512, 768, 1024, 8192, 8448]);
     gl.addProtocol('napolifont', async ({ url }, controller) => {
@@ -77,8 +89,6 @@ async function vectorMap(host, onMove, onMapClick, onNote) {
     read(new URL('cartography/style.json', assets), undefined, 'json'),
     installProtocols(gl)
   ]);
-  // The local cache starts at z9. Lower levels show the wider region using the same live tileset.
-  style.sources.openmaptiles.minzoom = 0;
   const map = new gl.Map({
     container: host, style, center: [city.lon, city.lat], zoom: initialZoom,
     minZoom: 3, maxZoom: 19, maxPitch: 0, dragRotate: false, pitchWithRotate: false,
@@ -147,7 +157,10 @@ function loadLeaflet() {
 }
 
 async function rasterMap(host, onMove, onMapClick, onNote) {
-  const L = await loadLeaflet();
+  const [L, coverage] = await Promise.all([
+    loadLeaflet(),
+    read(new URL('cartography/bounds.json', assets), undefined, 'json').catch(() => ({}))
+  ]);
   host.replaceChildren();
   host.classList.remove('maplibregl-map');
   const map = L.map(host, {
@@ -155,10 +168,46 @@ async function rasterMap(host, onMove, onMapClick, onNote) {
     fadeAnimation: false, markerZoomAnimation: false, zoomSnap: 0,
     minZoom: 4, maxZoom: 20
   }).setView([city.lat, city.lon], initialZoom + 1);
-  const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  // Every regional image contains four of Leaflet's 256px tile quadrants.
+  function overviewTile({ x, y, z }) {
+    const level = z - 1;
+    const column = Math.floor(x / 2);
+    const row = Math.floor(y / 2);
+    if (level < 5 || level > 9 || !containsTile(coverage[level], column, row)) return null;
+    return new URL(`cartography/overview/${level}/${column}/${row}.webp`, assets).href;
+  }
+  const RegionalTiles = L.TileLayer.extend({
+    getTileUrl(coords) {
+      return overviewTile(coords) ?? L.TileLayer.prototype.getTileUrl.call(this, coords);
+    },
+    createTile(coords, done) {
+      const image = L.TileLayer.prototype.createTile.call(this, coords, done);
+      if (overviewTile(coords)) {
+        image.classList.add('regional-overview-tile');
+        image.style.mixBlendMode = 'normal';
+        image.style.objectFit = 'none';
+        image.style.objectPosition = `${coords.x % 2 ? '100%' : '0%'} ${coords.y % 2 ? '100%' : '0%'}`;
+      }
+      return image;
+    },
+    _initTile(image) {
+      L.TileLayer.prototype._initTile.call(this, image);
+      // Fractional zoom can leave a hairline between neighboring DOM images.
+      if (image.classList.contains('regional-overview-tile')) {
+        image.style.width = '257px';
+        image.style.height = '257px';
+      }
+    }
+  });
+  const tiles = new RegionalTiles('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxNativeZoom: 19, maxZoom: 20, crossOrigin: true,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
-  }).addTo(map);
+    attribution: '<a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>'
+  });
+  // Let the directory apply its initial fit before requesting visible tiles.
+  let attachTiles;
+  const ready = new Promise(resolve => {
+    attachTiles = requestAnimationFrame(() => { tiles.addTo(map); resolve(); });
+  });
   const attribution = host.parentElement.querySelector('.attribution');
   if (attribution) attribution.innerHTML = tiles.options.attribution;
   else L.control.attribution({ prefix: false }).addTo(map);
@@ -173,7 +222,7 @@ async function rasterMap(host, onMove, onMapClick, onNote) {
   const stopObserving = observeSize(host, () => map.invalidateSize({ pan: false }));
   // Leaflet uses 256-pixel tiles; the vector renderer uses 512. Keep one public zoom scale.
   return {
-    ready: Promise.resolve(),
+    ready,
     project(lat, lon) {
       const { x, y } = map.latLngToContainerPoint([lat, lon]);
       return [x, y];
@@ -195,7 +244,7 @@ async function rasterMap(host, onMove, onMapClick, onNote) {
     },
     zoomBy(delta) { map.setZoom(map.getZoom() + delta, { animate: false }); },
     getZoom() { return map.getZoom() - 1; },
-    remove() { stopObserving(); map.remove(); }
+    remove() { cancelAnimationFrame(attachTiles); stopObserving(); map.remove(); }
   };
 }
 
