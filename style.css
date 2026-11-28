@@ -18,3 +18,4 @@ button.city-label{pointer-events:auto;font:550 14px DM,system-ui,sans-serif;gap:
 @media(max-width:740px){button.city-label{min-height:32px;font-size:13px}}
 .brand em{margin-left:3px}.rule{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4}
 @media(max-width:740px){.map-section:has(.detail:not([hidden])) .attribution{display:block;top:0;bottom:auto;left:0;right:auto;z-index:7;line-height:1.1}.map-section:has(.detail:not([hidden])) .city-label{top:15px}}
+.cluster-key{width:15px;height:15px;display:inline-grid;place-items:center;background:#314e45;border-radius:50%;color:#fff;font:600 10px/1 DM,sans-serif}
